@@ -40,7 +40,7 @@ misma estética, distribución y maquetación (mismo `assets/styles.css`, `site.
 - Fotos de stock con licencia de Magnific (Freepik), reales (no generadas con IA) y distintas de las de la web
   matriz. Todas llevan el prefijo `res-` en `assets/img/`: tarjeta 16:10 (`-400`, `-800`) y cabecera 2,4:1
   (`-cab-768`, `-cab-1280`, `-cab-1920`), en WebP.
-- **Pendiente**: si las imágenes son fondos verdes lisos, son provisionales. `herramientas/fotos.py` lleva el identificador
+- Para regenerarlas, `herramientas/fotos.py` lleva el identificador
   de stock y el encuadre de cada foto: guardar los originales como `<nombre>.jpg` en una carpeta y ejecutar
   `python3 herramientas/fotos.py CARPETA assets/img /tmp/hoja-`.
 
