@@ -3,6 +3,7 @@ title: "Sanidad pública o seguro privado en Tenerife | Retuerto y Asociados"
 description: "Quién tiene derecho a la sanidad pública al mudarse a Tenerife, cómo se pide la tarjeta sanitaria y cuándo compensa un seguro médico privado."
 date: 2026-12-21 01:30:00
 permalink: /blog/sanidad-publica-o-seguro-privado-al-llegar-a-tenerife/
+ref: "pub"
 imagen: "res-sanidad"
 imagen_alt: "Dos personas mayores esperan sentadas junto a la recepción de una clínica"
 posicion: "45% 50%"

@@ -3,6 +3,7 @@ title: "Bonificación del seguro de otro país: cómo usarla | Retuerto y Asocia
 description: "Cómo pedir el certificado de siniestralidad antes de mudarte, qué datos debe incluir y cómo aprovechar tus años sin partes al asegurar el coche en Tenerife."
 date: 2026-12-21 01:00:00
 permalink: /blog/historial-sin-siniestros-de-otro-pais-bonificacion/
+ref: "his"
 imagen: "res-historial"
 imagen_alt: "Hombre con barba lee unos papeles junto a un coche oscuro"
 posicion: "40% 40%"

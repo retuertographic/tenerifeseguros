@@ -3,6 +3,7 @@ title: "¿Norte o sur de Tenerife? Así influye en tu seguro | Retuerto y Asocia
 description: "Humedad, sol, salitre, distancias y viviendas vacías: cómo influye en tu seguro de hogar, coche y salud la zona de Tenerife en la que elijas vivir."
 date: 2026-12-21 00:20:00
 permalink: /blog/norte-o-sur-de-tenerife-como-influye-en-tu-seguro/
+ref: "zon"
 imagen: "res-norte-sur"
 imagen_alt: "Vista aérea de la costa de Puerto de la Cruz, en Tenerife"
 posicion: "45% 50%"

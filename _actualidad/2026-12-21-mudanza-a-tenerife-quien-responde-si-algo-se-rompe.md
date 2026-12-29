@@ -3,6 +3,7 @@ title: "Mudanza a Tenerife por barco: seguro y reclamación | Retuerto y Asociad
 description: "Contenedor, grupaje o maletas: qué cubre la empresa de mudanzas, qué cubre un seguro de transporte y cómo reclamar si tus cosas llegan dañadas a Tenerife."
 date: 2026-12-21 00:10:00
 permalink: /blog/mudanza-a-tenerife-quien-responde-si-algo-se-rompe/
+ref: "tra"
 imagen: "res-mudanza"
 imagen_alt: "Hombre con una tableta junto a una furgoneta cargada de cajas"
 posicion: "40% 40%"

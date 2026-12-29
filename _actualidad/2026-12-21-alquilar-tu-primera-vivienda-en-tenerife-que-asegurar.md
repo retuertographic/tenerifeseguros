@@ -3,6 +3,7 @@ title: "Primera vivienda de alquiler en Tenerife: seguros | Retuerto y Asociados
 description: "Qué revisar en el contrato, en el piso y en el seguro cuando alquilas tu primera vivienda en Tenerife recién llegado a la isla."
 date: 2026-12-21 00:40:00
 permalink: /blog/alquilar-tu-primera-vivienda-en-tenerife-que-asegurar/
+ref: "pis"
 imagen: "res-alquilar"
 imagen_alt: "Una pareja visita un piso vacío acompañada por una agente"
 posicion: "45% 40%"

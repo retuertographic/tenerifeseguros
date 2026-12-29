@@ -3,6 +3,7 @@ title: "Traer tu coche a Tenerife: seguro y matrícula | Retuerto y Asociados"
 description: "Qué revisar si te mudas a Tenerife con tu coche: travesía, aduana, matrícula, ITV y hasta cuándo te sirve el seguro de tu país de origen."
 date: 2026-12-21 01:20:00
 permalink: /blog/traer-tu-coche-a-tenerife-seguro-y-matricula/
+ref: "coc"
 imagen: "res-traer-coche"
 imagen_alt: "Mujer junto a un coche con la puerta abierta mira el mar"
 posicion: "75% 40%"

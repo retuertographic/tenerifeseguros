@@ -3,6 +3,7 @@ title: "Seguro de hogar al comprar casa en Tenerife | Retuerto y Asociados"
 description: "Continente, contenido, capital, humedad y responsabilidad civil: cómo elegir el seguro de hogar al comprar una vivienda en Tenerife sin pagar de más."
 date: 2026-12-21 00:50:00
 permalink: /blog/seguro-de-hogar-al-comprar-casa-en-tenerife/
+ref: "hog"
 imagen: "res-comprar-casa"
 imagen_alt: "Balcón blanco con flores rojas en Puerto de la Cruz, Tenerife"
 posicion: "80% 50%"

@@ -3,6 +3,7 @@ title: "NIE y seguros en Tenerife: qué documentos piden | Retuerto y Asociados"
 description: "Qué documentos necesitas para contratar un seguro de coche, hogar, salud o vida recién llegado a Tenerife y qué puedes hacer si aún no tienes el NIE."
 date: 2026-12-21 00:00:00
 permalink: /blog/documentos-para-contratar-un-seguro-nie-y-empadronamiento/
+ref: "doc"
 imagen: "res-documentos"
 imagen_alt: "Pasaporte y lápiz sobre un formulario, junto a un ordenador portátil"
 posicion: "65% 50%"

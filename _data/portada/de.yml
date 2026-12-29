@@ -95,7 +95,7 @@ form:
     - { b: "Unverbindlich und ohne Kosten", s: "Wir nennen Ihnen Preis und Leistungen, Sie entscheiden." }
   eyebrow: "Ein Fachmann kümmert sich"
   titulo: "Welche Fragen haben Sie?"
-  texto: "Das Formular ist auf Englisch. Sie erhalten ein Angebot und einen passenden Vergleich."
+  texto: "Sie erhalten ein Angebot und einen passenden Vergleich."
   alt: "Sie sehen das Formular nicht?"
   alt_b: "In einem neuen Fenster öffnen"
   nota: "Sie schreiben lieber direkt? E-Mail an <a href=\"mailto:info@retuertoyasociados.com\">info@retuertoyasociados.com</a> oder WhatsApp an +34 667 420 381."

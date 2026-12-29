@@ -17,7 +17,7 @@ Misma estética que la web matriz ([retuertoyasociados.com](https://retuertoyaso
 - `ref` en el front matter une las versiones de una misma página: genera `hreflang` y el selector de idioma. Si una página no
   está traducida, el selector lleva a la portada de ese idioma.
 - Traducidos: los 6 artículos de inversores y propietarios y 4 de nuevos residentes. Los demás están solo en español.
-- El formulario del CRM solo existe en español e inglés: en alemán y neerlandés se muestra el inglés.
+- El formulario del CRM existe en los cuatro idiomas (`assets/formulario-crm.js`).
 
 ## Blog: añadir o programar artículos
 
