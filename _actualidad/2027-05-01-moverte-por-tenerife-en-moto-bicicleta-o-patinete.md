@@ -3,6 +3,7 @@ title: "Moto, bici y patinete en Tenerife: qué seguro | Retuerto y Asociados"
 description: "Qué seguro es obligatorio para moto y patinete eléctrico, qué cubre a quien va en bicicleta y qué revisar antes de moverte por Tenerife sin coche."
 date: 2027-05-01
 permalink: /blog/moverte-por-tenerife-en-moto-bicicleta-o-patinete/
+ref: "mov"
 imagen: "res-moverte"
 imagen_alt: "Motorista con casco circula por una carretera entre rocas"
 posicion: "40% 50%"

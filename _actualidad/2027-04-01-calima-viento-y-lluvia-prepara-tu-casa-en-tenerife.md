@@ -3,6 +3,7 @@ title: "Calima, viento y lluvia: prepara tu casa en Tenerife | Retuerto y Asocia
 description: "Cómo preparar una vivienda para la calima, los temporales de viento y las lluvias intensas en Tenerife, y qué mantenimiento espera ver tu seguro."
 date: 2027-04-01
 permalink: /blog/calima-viento-y-lluvia-prepara-tu-casa-en-tenerife/
+ref: "cal"
 imagen: "res-calima"
 imagen_alt: "Playa desierta cubierta por una bruma de color ocre"
 posicion: "50% 50%"

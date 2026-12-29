@@ -3,6 +3,7 @@ title: "Piscina, jardín y terraza: tu seguro en Tenerife | Retuerto y Asociados
 description: "Piscina, muros, árboles, pérgolas y placas solares: qué hay que declarar en el seguro de hogar y quién responde si alguien se hace daño en tu casa."
 date: 2027-05-15
 permalink: /blog/piscina-jardin-y-terraza-responsabilidad-civil-en-tenerife/
+ref: "jar"
 imagen: "res-piscina"
 imagen_alt: "Piscina con césped y terraza de madera frente al mar"
 posicion: "60% 55%"

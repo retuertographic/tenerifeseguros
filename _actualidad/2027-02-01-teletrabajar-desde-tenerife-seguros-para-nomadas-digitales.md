@@ -3,6 +3,7 @@ title: "Teletrabajar desde Tenerife: qué seguros necesitas | Retuerto y Asociad
 description: "Salud, equipo, responsabilidad civil y baja laboral: qué revisar si trabajas en remoto desde Tenerife, por cuenta propia o para una empresa de fuera."
 date: 2027-02-01
 permalink: /blog/teletrabajar-desde-tenerife-seguros-para-nomadas-digitales/
+ref: "tel"
 imagen: "res-teletrabajo"
 imagen_alt: "Hombre trabaja con un portátil en una terraza frente al mar"
 posicion: "65% 50%"

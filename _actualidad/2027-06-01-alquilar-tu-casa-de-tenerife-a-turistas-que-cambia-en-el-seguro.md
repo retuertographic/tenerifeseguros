@@ -3,6 +3,7 @@ title: "Alquilar tu casa a turistas en Tenerife: el seguro | Retuerto y Asociado
 description: "Antes de anunciar tu vivienda en una plataforma: normativa canaria, permiso de la comunidad, por qué no vale el seguro de hogar normal y qué pedir en su lugar."
 date: 2027-06-01
 permalink: /blog/alquilar-tu-casa-de-tenerife-a-turistas-que-cambia-en-el-seguro/
+ref: "tur"
 imagen: "res-vacacional"
 imagen_alt: "Una pareja saluda a un hombre con chaqueta en una vivienda luminosa"
 posicion: "45% 35%"

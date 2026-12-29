@@ -3,6 +3,7 @@ title: "Jubilarse en Tenerife: seguros que importan | Retuerto y Asociados"
 description: "Qué seguros conviene ordenar si te mudas a Tenerife al jubilarte: asistencia sanitaria, límites de edad, decesos con repatriación, hogar y dependencia."
 date: 2027-01-15
 permalink: /blog/jubilarse-en-tenerife-salud-decesos-y-repatriacion/
+ref: "jub"
 imagen: "res-jubilarse"
 imagen_alt: "Pareja de pelo canoso pasea de la mano por la playa"
 posicion: "65% 45%"

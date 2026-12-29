@@ -3,6 +3,7 @@ title: "Casa en Tenerife vacía parte del año: el seguro | Retuerto y Asociados
 description: "Segunda residencia o vida entre dos países: qué cambia en el seguro de hogar cuando la vivienda se queda vacía, y qué hacer antes de cerrar la puerta."
 date: 2027-03-15
 permalink: /blog/casa-en-tenerife-vacia-parte-del-ano-como-asegurarla/
+ref: "vac"
 imagen: "res-segunda-residencia"
 imagen_alt: "Casa de paredes amarillas con las contraventanas cerradas y tejado de teja"
 posicion: "65% 45%"

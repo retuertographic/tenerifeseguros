@@ -3,6 +3,7 @@ title: "Seguro de comunidad y seguro de tu piso en Tenerife | Retuerto y Asociad
 description: "Qué cubre la póliza de la comunidad de propietarios, qué queda para tu seguro de hogar y qué pedir al administrador si compras un piso en Tenerife."
 date: 2027-02-15
 permalink: /blog/seguro-de-la-comunidad-y-seguro-de-tu-piso/
+ref: "com"
 imagen: "res-comunidad"
 imagen_alt: "Edificios de viviendas claros con balcones y contraventanas verdes"
 posicion: "60% 50%"

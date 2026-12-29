@@ -3,6 +3,7 @@ title: "Mudarte a Tenerife con niños: colegio y seguros | Retuerto y Asociados"
 description: "Llegar en verano para empezar el curso en septiembre: plaza escolar, vacunas, pediatra, actividades y qué seguros tienen sentido para una familia en Tenerife."
 date: 2027-06-15
 permalink: /blog/mudarte-a-tenerife-con-ninos-colegio-salud-y-seguros/
+ref: "nin"
 imagen: "res-ninos"
 imagen_alt: "Una mujer agachada habla con un niño que lleva mochila"
 posicion: "60% 40%"

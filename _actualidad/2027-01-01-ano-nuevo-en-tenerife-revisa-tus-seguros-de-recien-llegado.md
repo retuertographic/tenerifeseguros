@@ -3,6 +3,7 @@ title: "Año nuevo en Tenerife: revisa tus seguros | Retuerto y Asociados"
 description: "Una revisión de una hora para quien lleva menos de un año en Tenerife: direcciones, seguros duplicados, vencimientos y documentos que han cambiado."
 date: 2027-01-01
 permalink: /blog/ano-nuevo-en-tenerife-revisa-tus-seguros-de-recien-llegado/
+ref: "ano"
 imagen: "res-ano-nuevo"
 imagen_alt: "Mujer pensativa con un bolígrafo y una agenda rosa en casa"
 posicion: "70% 45%"

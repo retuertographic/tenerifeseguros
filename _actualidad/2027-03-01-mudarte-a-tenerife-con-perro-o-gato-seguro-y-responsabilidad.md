@@ -3,6 +3,7 @@ title: "Mudarte a Tenerife con perro o gato: seguros | Retuerto y Asociados"
 description: "Qué preparar para viajar con tu mascota a Tenerife, qué dice la ley sobre el seguro de los perros y qué diferencia hay entre responsabilidad civil y veterinario."
 date: 2027-03-01
 permalink: /blog/mudarte-a-tenerife-con-perro-o-gato-seguro-y-responsabilidad/
+ref: "mas"
 imagen: "res-mascotas"
 imagen_alt: "Mujer sentada junto al mar le da la mano a su perro negro"
 posicion: "60% 40%"

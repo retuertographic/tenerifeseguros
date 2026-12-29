@@ -3,6 +3,7 @@ title: "Hipoteca recién llegado: seguros que pide el banco | Retuerto y Asociad
 description: "Seguro de daños, de vida y de protección de pagos: qué puede exigir el banco, qué es opcional y cómo comparar la bonificación del interés."
 date: 2027-04-15
 permalink: /blog/hipoteca-recien-llegado-a-tenerife-seguros-del-banco/
+ref: "hip"
 imagen: "res-hipoteca"
 imagen_alt: "Una pareja revisa documentos con una asesora en una oficina"
 posicion: "60% 40%"
