@@ -3,6 +3,7 @@ title: "Seguro de coche con carné extranjero | Retuerto y Asociados"
 description: "Permisos de la Unión Europea, de países con convenio y del resto: cuánto tiempo puedes conducir en España siendo residente y cómo afecta a tu seguro."
 date: 2026-12-21 01:10:00
 permalink: /blog/seguro-de-coche-con-carnet-extranjero/
+ref: "car"
 imagen: "res-carnet"
 imagen_alt: "Hombre joven con camisa de cuadros conduce un coche"
 posicion: "40% 40%"

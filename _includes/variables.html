@@ -1,22 +1,26 @@
-{%- comment -%} Rutas relativas según la profundidad de la página y direcciones absolutas del sitio. {%- endcomment -%}
+{%- comment -%} Rutas relativas según la profundidad de la página, idioma y direcciones absolutas del sitio.
+Idiomas: es en la raíz; en, de y nl (flamenco, nl-BE) en su carpeta. Textos en _data/idiomas.yml. {%- endcomment -%}
+{%- assign lx = site.data.idiomas[page.lang] -%}
+{%- if page.lang == "es" -%}{%- assign matriz_l = site.matriz -%}{%- else -%}{%- assign matriz_l = site.matriz | append: "/en" -%}{%- endif -%}
 {%- assign partes = page.url | split: "/" -%}
 {%- assign ultimo = page.url | slice: -1, 1 -%}
 {%- if ultimo == "/" -%}{%- assign prof = partes.size | minus: 1 -%}{%- else -%}{%- assign prof = partes.size | minus: 2 -%}{%- endif -%}
 {%- if prof < 0 -%}{%- assign prof = 0 -%}{%- endif -%}
 {%- capture r_raiz -%}{%- for i in (1..prof) -%}../{%- endfor -%}{%- endcapture -%}
-{%- if page.lang == "en" -%}{%- assign prof_idioma = prof | minus: 1 -%}{%- else -%}{%- assign prof_idioma = prof -%}{%- endif -%}
+{%- if page.lang == "es" -%}{%- assign prof_idioma = prof -%}{%- else -%}{%- assign prof_idioma = prof | minus: 1 -%}{%- endif -%}
 {%- capture r_idioma -%}{%- for i in (1..prof_idioma) -%}../{%- endfor -%}{%- endcapture -%}
 {%- if page.absoluto -%}
 {%- capture r_raiz -%}{{ site.baseurl }}/{%- endcapture -%}
-{%- if page.lang == "en" -%}{%- capture r_idioma -%}{{ site.baseurl }}/en/{%- endcapture -%}{%- else -%}{%- assign r_idioma = r_raiz -%}{%- endif -%}
+{%- capture r_idioma -%}{{ site.baseurl }}{{ lx.dir }}/{%- endcapture -%}
 {%- endif -%}
-{%- if page.absoluto -%}{%- assign propio = r_idioma -%}{%- elsif ultimo == "/" -%}{%- assign propio = "./" -%}{%- else -%}{%- assign propio = partes | last -%}{%- endif -%}
 {%- capture base_abs -%}{{ site.url }}{{ site.baseurl }}{%- endcapture -%}
-{%- if page.lang == "en" -%}
-{%- capture url_en -%}{{ base_abs }}{{ page.url }}{%- endcapture -%}{%- capture url_es -%}{{ base_abs }}/{{ page.alt }}{%- endcapture -%}
-{%- else -%}
-{%- capture url_es -%}{{ base_abs }}{{ page.url }}{%- endcapture -%}{%- capture url_en -%}{{ base_abs }}/{{ page.alt }}{%- endcapture -%}
-{%- endif -%}
-{%- if page.lang == "en" -%}{%- assign url_propia = url_en -%}{%- else -%}{%- assign url_propia = url_es -%}{%- endif -%}
-{%- assign alt = page.alt -%}
+{%- capture url_propia -%}{{ base_abs }}{{ page.url }}{%- endcapture -%}
 {%- if content contains 'class="articulo-body"' -%}{%- assign es_articulo = true -%}{%- else -%}{%- assign es_articulo = false -%}{%- endif -%}
+{%- comment -%} Versiones de esta página en otros idiomas: páginas o artículos ya publicados con el mismo «ref». {%- endcomment -%}
+{%- assign alt_es = "" -%}{%- assign alt_en = "" -%}{%- assign alt_de = "" -%}{%- assign alt_nl = "" -%}
+{%- if page.ref -%}
+{%- assign _v1 = site.pages | where: "ref", page.ref -%}
+{%- assign _v2 = site.actualidad | where_exp: "d", "d.date <= site.time" | where: "ref", page.ref -%}
+{%- assign _vt = _v1 | concat: _v2 -%}
+{%- for v in _vt -%}{%- case v.lang -%}{%- when "es" -%}{%- assign alt_es = v.url -%}{%- when "en" -%}{%- assign alt_en = v.url -%}{%- when "de" -%}{%- assign alt_de = v.url -%}{%- when "nl" -%}{%- assign alt_nl = v.url -%}{%- endcase -%}{%- endfor -%}
+{%- endif -%}

@@ -3,6 +3,7 @@ title: "Volcán, temporales y Consorcio de Seguros en Tenerife | Retuerto y Asoc
 description: "Qué es el Consorcio de Compensación de Seguros, qué catástrofes cubre, qué necesitas para tener derecho y qué daños atiende tu aseguradora de siempre."
 date: 2026-12-21 00:30:00
 permalink: /blog/volcan-temporales-y-consorcio-de-compensacion-de-seguros/
+ref: "vol"
 imagen: "res-volcan"
 imagen_alt: "Montaña volcánica sobre un extenso pinar bajo un cielo despejado"
 posicion: "60% 35%"

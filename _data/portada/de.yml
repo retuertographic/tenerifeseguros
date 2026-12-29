@@ -1,0 +1,110 @@
+hero:
+  eyebrow: "Versicherungen auf Teneriffa · Leben und investieren"
+  h1: "Auf Teneriffa leben oder investieren: von Anfang an richtig versichert"
+  lead: "Anmeldung, Auto und Familie, wenn Sie umziehen. Wohnungen, Mehrfamilienhäuser, Vermietung und Firma, wenn Sie investieren. Als Makler vergleichen wir mehrere Gesellschaften und erklären die Unterschiede verständlich. Dabei vertreten wir Sie, nicht den Versicherer."
+  b1: "Ich ziehe um"
+  b2: "Ich investiere oder besitze Immobilien"
+  respaldo: "Ihr bester Rückhalt"
+  stats:
+    - { b: "34+", s: "Jahre Beratung in Versicherungsfragen" }
+    - { b: "Vor Ort", s: "Büro in Santa Cruz de Tenerife" }
+    - { b: "Im Vergleich", s: "mehrere Gesellschaften für Ihren Fall" }
+    - { b: "Ohne Kosten", s: "für unsere Beratung" }
+entradas:
+  h2: "Was führt Sie nach Teneriffa?"
+  p: "Eine Familie, die sich hier niederlässt, braucht etwas anderes als jemand, der eine Wohnung zum Vermieten kauft. Wählen Sie Ihre Situation."
+  items:
+    - foto: "res-mudarte"
+      alt: "Ein Mann und eine Frau tragen lächelnd Umzugskartons in ein Haus"
+      eyebrow: "Ich ziehe um"
+      h3: "Auswandern auf die Insel"
+      p: "Sie wechseln nicht nur die Wohnung, sondern auch das System: andere Regeln, andere Gesellschaften, eine andere Sprache."
+      lista: ["Krankenversicherung, die für die Anmeldung genügt", "Auto, Kennzeichen und deutscher Führerschein", "Eigentum oder Mietwohnung", "Leben, Sterbefall mit Rückführung und Haustiere"]
+    - foto: "res-invertir"
+      alt: "Luftaufnahme vom Strand Las Teresitas und San Andrés, Santa Cruz de Tenerife"
+      propiedad: true
+      eyebrow: "Ich investiere oder besitze Immobilien"
+      h3: "Kaufen, vermieten, verwalten"
+      p: "Ob Sie hier leben oder in Deutschland, Österreich oder der Schweiz: Es geht darum, Ihr Eigentum auf den Kanaren und die Einnahmen daraus zu schützen."
+      lista: ["Wohnungen, Häuser und ganze Gebäude", "Mietausfall und Schäden durch Mieter", "Umbau vor Vermietung oder Verkauf", "Haftung als Eigentümer und als Unternehmen"]
+bloques: ["vivir", "invertir"]
+vivir:
+  id: "leben"
+  grid: "g4"
+  eyebrow: "Ich ziehe um"
+  h2: "Was Sie beim Umzug nach Teneriffa versichern sollten"
+  p: "Sie müssen nicht alles am ersten Tag abschließen. Diese Punkte führen am häufigsten zu Fragen und zu bösen Überraschungen."
+  cards:
+    - { u: "umzug-nach-teneriffa-welche-versicherungen", foto: "res-mudarte", alt: "Ein Mann und eine Frau tragen Umzugskartons in ein Haus", h3: "Womit anfangen?", p: "Was vor der Abreise, was in den ersten Wochen und was später ansteht.", more: "Zur Reihenfolge" }
+    - { u: "krankenversicherung-fuer-die-anmeldung-in-spanien", foto: "res-salud-residencia", alt: "Ärztin im Gespräch mit einem Patienten", h3: "Krankenversicherung", p: "Was bei der Anmeldung verlangt wird und warum die EHIC-Karte nicht reicht.", more: "Die Anforderungen" }
+    - { u: "autoversicherung-mit-deutschem-fuehrerschein-in-spanien", foto: "res-carnet", alt: "Junger Mann im karierten Hemd am Steuer", h3: "Führerschein und Auto", p: "Wie lange der deutsche Führerschein gilt und was mit Ihrer Schadenfreiheit passiert.", more: "Fall prüfen" }
+    - { u: "vulkan-unwetter-und-consorcio-wer-zahlt", foto: "res-volcan", alt: "Vulkanberg über einem weiten Kiefernwald", h3: "Vulkan und Unwetter", p: "Wer außergewöhnliche Schäden bezahlt und welche Bedingung Sie erfüllen müssen.", more: "Wer zahlt" }
+invertir:
+  id: "investieren"
+  grid: "g3-blog"
+  eyebrow: "Ich investiere oder besitze Immobilien"
+  h2: "Versicherungen für Investoren und Eigentümer"
+  p: "Eine Immobilie ist ein Wert und zugleich eine Quelle von Haftung. Diese Ratgeber begleiten eine Investition vom Kauf bis zur Vermietung."
+  cards:
+    - { u: "immobilien-auf-teneriffa-als-kapitalanlage-versicherungen", foto: "res-invertir", alt: "Luftaufnahme vom Strand Las Teresitas, Santa Cruz de Tenerife", h3: "Immobilie als Kapitalanlage", p: "Welcher Schutz vor, bei und nach dem Notartermin zählt.", more: "Schritt für Schritt" }
+    - { u: "mehrfamilienhaus-oder-mehrere-wohnungen-eine-police-oder-mehrere", foto: "res-edificio", alt: "Fassade eines Wohnhauses mit Balkonen", h3: "Ein Gebäude oder mehrere Wohnungen", p: "Wann eine einzige Police sinnvoll ist und wann jede Wohnung ihre eigene braucht.", more: "Vergleichen" }
+    - { u: "wohnung-auf-teneriffa-vermieten-mietausfall-schaeden-haftung", foto: "res-comprar-alquilar", alt: "Übergabe der Wohnungsschlüssel", h3: "Kaufen und vermieten", p: "Mietausfall, Schäden und Haftung: drei Risiken, drei Antworten.", more: "Miete absichern" }
+    - { u: "renovieren-vor-vermietung-oder-verkauf-wer-haftet-fuer-die-baustelle", foto: "res-reforma", alt: "Handwerker mit gelbem Helm misst eine Wand aus", h3: "Renovieren vor Vermietung oder Verkauf", p: "Was Ihre Police während der Arbeiten deckt und was die des Bauunternehmens decken muss.", more: "Vor Baubeginn" }
+    - { u: "ferienhaus-auf-teneriffa-versichern-ohne-wohnsitz-in-spanien", foto: "res-no-residente", alt: "Häuser und Palmen an einem Jachthafen, dahinter Steilküste", h3: "Ferienhaus ohne Wohnsitz in Spanien", p: "So versichern und betreuen Sie Ihr Eigentum aus der Ferne.", more: "Aus der Ferne" }
+    - { u: "firma-auf-den-kanaren-gruenden-versicherungen-im-ersten-jahr", foto: "res-empresa", alt: "Frau mit Schürze hängt ein Schild an die Ladentür", h3: "Firma auf den Kanaren gründen", p: "Was Pflicht ist, was Geschäftspartner verlangen und was den Betrieb trägt.", more: "Das erste Jahr" }
+corredor:
+  eyebrow: "Gut zu wissen"
+  h2: "Was ein Versicherungsmakler in Spanien tut"
+  p: ["Ein Vertreter arbeitet für eine Gesellschaft. Ein Makler, auf Spanisch corredor de seguros, arbeitet für den Kunden: Er sichtet den Markt, empfiehlt den Schutz und steht auf der Seite der Versicherten.", "Wir sind bei der spanischen Versicherungsaufsicht DGSFP unter der Nummer J-2690 eingetragen."]
+  b: "Über uns (auf Englisch)"
+  checks:
+    - { b: "Wir vergleichen den Markt", s: "Unsere Beratung stützt sich auf die objektive Analyse von Verträgen ausreichend vieler Gesellschaften." }
+    - { b: "Es kostet Sie nichts", s: "Der Versicherer vergütet den Makler über eine Provision. In der Regel entstehen dem Kunden keine Kosten." }
+    - { b: "Wir kümmern uns", s: "Vom Abschluss bis zur Abwicklung eines Schadens, falls es dazu kommt." }
+    - { b: "Wir vertreten Ihre Interessen", s: "Gegenüber der Gesellschaft, wenn es darauf ankommt." }
+blog:
+  h2: "Neu in unserem Blog"
+  p: "Ratgeber für alle, die sich auf Teneriffa niederlassen, kaufen oder vermieten."
+  b: "Alle Artikel ansehen"
+mitos:
+  eyebrow: "Verbreitete Irrtümer"
+  h2: "Was viele glauben und was wirklich gilt"
+  p: "Sechs Annahmen, die wir oft hören und die teuer werden können."
+  items:
+    - { f: "„Meine deutsche Versicherung gilt auch hier.“", r: "Viele Verträge decken Reisen und befristete Aufenthalte, aber keinen Umzug und kein Haus im Ausland. Lassen Sie sich die Antwort Ihrer Gesellschaft schriftlich geben." }
+    - { f: "„Wenn der Vulkan mein Haus zerstört, zahlt der Staat.“", r: "Es zahlt das Consorcio de Compensación de Seguros, aber nur, wenn für die beschädigte Sache eine gültige Police besteht. Sonst bleiben allenfalls öffentliche Hilfen." }
+    - { f: "„Ich versichere das Haus zum Kaufpreis.“", r: "Im Kaufpreis steckt das Grundstück, und das brennt nicht. Versichert werden die Kosten des Wiederaufbaus. Sie können niedriger oder höher sein." }
+    - { f: "„Die Police der Eigentümergemeinschaft deckt meine Wohnung.“", r: "Sie deckt vor allem Gebäude und Gemeinschaftsflächen. Einbauten, Möbel, Ihre Haftung und die Mieteinnahmen bleiben meist außen vor." }
+    - { f: "„Die Kaution schützt mich vor Problemen mit Mietern.“", r: "Die Kaution ist begrenzt. Ein längerer Zahlungsausfall oder ein größerer Schaden übersteigt sie schnell. Dafür gibt es eigene Versicherungen." }
+    - { f: "„Mit der Hypothek muss ich die Versicherungen der Bank nehmen.“", r: "Die Bank darf eine Gebäudeversicherung verlangen, muss aber eine gleichwertige Police einer anderen Gesellschaft akzeptieren. Eventuell entfällt ein Zinsnachlass. Rechnen Sie nach." }
+faq:
+  h2: "Häufige Fragen"
+  items:
+    - { q: "Kann ich schon vor der Ankunft eine Versicherung abschließen?", a: "In vielen Fällen ja. Die Wohngebäude- und Hausratversicherung kann am Tag des Notartermins beginnen. Unterlagen lassen sich digital übermitteln und unterschreiben." }
+    - { q: "Was, wenn ich noch keine NIE habe?", a: "Das hängt von Versicherung und Gesellschaft ab. Manche akzeptieren den Reisepass und tragen die Nummer später nach, andere nicht. Sagen Sie uns, welche Dokumente Sie schon haben." }
+    - { q: "Kann ich mein Haus auf Teneriffa versichern, wenn ich in Deutschland lebe?", a: "Ja. Ein Wohnsitz in Spanien ist dafür nicht nötig. Wichtig ist die Angabe, dass es nicht Ihr Hauptwohnsitz ist und wie lange es leer steht. Mehr dazu unter <a href=\"blog/ferienhaus-auf-teneriffa-versichern-ohne-wohnsitz-in-spanien/\">Ferienhaus ohne Wohnsitz in Spanien</a>." }
+    - { q: "Ich besitze mehrere Wohnungen. Eine Police oder mehrere?", a: "Das hängt davon ab, ob sie ein ganzes Gebäude bilden, wie sie genutzt werden und wem sie gehören. Beide Wege vergleichen wir in <a href=\"blog/mehrfamilienhaus-oder-mehrere-wohnungen-eine-police-oder-mehrere/\">Mehrfamilienhaus oder mehrere Wohnungen</a>." }
+    - { q: "In welcher Sprache sind die Verträge?", a: "Verträge spanischer Gesellschaften sind in der Regel auf Spanisch. Fragen Sie vor der Unterschrift nach, was gedeckt ist, was ausgeschlossen ist und was Sie angeben müssen." }
+    - { q: "Was kostet Ihre Beratung?", a: "Der Versicherer vergütet den Makler über eine Provision. In der Regel kostet Sie unser Service daher nichts. Preis und Leistungen erhalten Sie schriftlich, und Sie entscheiden." }
+form:
+  h2: "Schildern Sie uns Ihren Fall, wir erstellen ein Angebot"
+  p: "Sie erhalten einen Vergleich der passenden Möglichkeiten. Am schnellsten geht es, wenn Sie gleich Folgendes angeben:"
+  datos:
+    - { b: "Wenn Sie umziehen", s: "Wann Sie ankommen, in welche Gemeinde, wie viele Personen und ob Sie ein Auto mitbringen." }
+    - { b: "Wenn Sie investieren oder Immobilien besitzen", s: "Art und Lage der Immobilie, Nutzung (leer, langfristig vermietet, Ferienvermietung) und geplante Arbeiten." }
+    - { b: "Unverbindlich und ohne Kosten", s: "Wir nennen Ihnen Preis und Leistungen, Sie entscheiden." }
+  eyebrow: "Ein Fachmann kümmert sich"
+  titulo: "Welche Fragen haben Sie?"
+  texto: "Das Formular ist auf Englisch. Sie erhalten ein Angebot und einen passenden Vergleich."
+  alt: "Sie sehen das Formular nicht?"
+  alt_b: "In einem neuen Fenster öffnen"
+  nota: "Sie schreiben lieber direkt? E-Mail an <a href=\"mailto:info@retuertoyasociados.com\">info@retuertoyasociados.com</a> oder WhatsApp an +34 667 420 381."
+panel:
+  h2: "Sie sind bereits Kunde?"
+  p: "Im privaten Bereich e-Client sehen Sie jederzeit Policen und Zahlungen ein und melden Schäden."
+indice:
+  h1: "Blog: Versicherungen für Leben und Investieren auf Teneriffa"
+  p: "Was Sie wissen sollten, wenn Sie auf die Insel ziehen, kaufen oder vermieten: was zu versichern ist, welche Papiere nötig sind und was warten kann."
+  mas: "Weitere Artikel bei Retuerto y Asociados (auf Englisch)"
+  panel: "Haben Sie eine konkrete Frage?"
+  panel_p: "Schreiben Sie uns, wir antworten ohne Fachchinesisch."

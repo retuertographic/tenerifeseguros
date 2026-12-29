@@ -3,6 +3,7 @@ title: "Seguro de salud para la residencia en España | Retuerto y Asociados"
 description: "Qué suelen pedir los consulados y extranjería al seguro médico, por qué una póliza de viaje no sirve y qué revisar antes de pagar la prima anual."
 date: 2026-12-21 01:40:00
 permalink: /blog/seguro-de-salud-para-residencia-en-espana/
+ref: "sal"
 imagen: "res-salud-residencia"
 imagen_alt: "Médica de pelo corto conversa con un paciente en su consulta"
 posicion: "40% 40%"

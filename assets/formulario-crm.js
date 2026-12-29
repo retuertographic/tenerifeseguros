@@ -19,7 +19,10 @@
 
   var bloques = document.querySelectorAll('[data-formulario-crm]');
   if (!bloques.length) return;
-  var idioma = (document.documentElement.lang || 'es').slice(0, 2) === 'en' ? 'en' : 'es';
+  var lang = (document.documentElement.lang || 'es').slice(0, 2);
+  // En alemán y flamenco se usa el formulario en inglés mientras el CRM no tenga uno propio.
+  var idioma = lang === 'es' ? 'es' : 'en';
+  var TITULOS = { es: 'Formulario de contacto', en: 'Contact form', de: 'Kontaktformular (auf Englisch)', nl: 'Contactformulier (in het Engels)' };
   var marcos = [];
 
   function altoTabla(ancho) {
@@ -38,7 +41,7 @@
   bloques.forEach(function (bloque) {
     var marco = document.createElement('iframe');
     marco.src = FORMULARIOS[idioma];
-    marco.title = idioma === 'en' ? 'Contact form' : 'Formulario de contacto';
+    marco.title = TITULOS[lang] || TITULOS.en;
     marco.loading = 'lazy';
     marco.setAttribute('scrolling', 'no');
     marco.addEventListener('load', function () {

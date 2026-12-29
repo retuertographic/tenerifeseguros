@@ -1,0 +1,13 @@
+{%- if page.ref -%}
+{%- if alt_es != "" %}<link rel="alternate" hreflang="es" href="{{ base_abs }}{{ alt_es }}">
+{% endif -%}
+{%- if alt_en != "" %}<link rel="alternate" hreflang="en" href="{{ base_abs }}{{ alt_en }}">
+{% endif -%}
+{%- if alt_de != "" %}<link rel="alternate" hreflang="de" href="{{ base_abs }}{{ alt_de }}">
+{% endif -%}
+{%- if alt_nl != "" %}<link rel="alternate" hreflang="nl-BE" href="{{ base_abs }}{{ alt_nl }}">
+<link rel="alternate" hreflang="nl" href="{{ base_abs }}{{ alt_nl }}">
+{% endif -%}
+{%- if alt_en != "" %}<link rel="alternate" hreflang="x-default" href="{{ base_abs }}{{ alt_en }}">
+{% endif -%}
+{%- endif -%}

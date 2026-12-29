@@ -1,0 +1,25 @@
+{%- comment -%} Índice del blog en cualquier idioma; textos en _data/portada/<lang>.yml (indice). {%- endcomment -%}
+{% include iconos.html %}{%- assign lx = site.data.idiomas[page.lang] -%}{%- assign B = site.data.portada[page.lang].indice -%}{%- assign img = site.baseurl | append: "/assets/img/" -%}
+{%- if page.lang == "es" -%}{%- assign matriz_l = site.matriz -%}{%- else -%}{%- assign matriz_l = site.matriz | append: "/en" -%}{%- endif -%}
+<main>
+
+<div class="page-head con-foto"><picture class="foto-fondo"><img src="{{ img }}res-blog-cab-1280.webp" srcset="{{ img }}res-blog-cab-768.webp 768w, {{ img }}res-blog-cab-1280.webp 1280w, {{ img }}res-blog-cab-1920.webp 1920w" sizes="100vw" width="1920" height="800" alt="" style="object-position:50% 50%" fetchpriority="high" decoding="async"></picture><div class="wrap">
+  <div class="crumbs"><a href="../index.html">{{ lx.inicio }}</a><span>/</span>Blog</div>
+  <h1>{{ B.h1 }}</h1>
+  <p>{{ B.p }}</p>
+</div></div>
+<section><div class="wrap">
+  <div class="grid g3" data-lote="12">{% include ultimos-articulos.html lang=page.lang n=200 solo_actualidad=true %}</div>
+  <div class="btn-par" style="margin-top:26px"><a class="btn btn-primary" href="../index.html#presupuesto">{{ lx.presupuesto }} {{ i_flecha }}</a><a class="btn btn-ghost" href="{{ matriz_l }}/blog/">{{ B.mas }} {{ i_flecha }}</a></div>
+</div></section>
+<section class="tight"><div class="wrap"><div class="panel">
+  <h2>{{ B.panel }}</h2>
+  <p>{{ B.panel_p }}</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="../index.html#presupuesto">{{ i_correo }}{{ lx.presupuesto }}</a>
+    <a class="btn btn-line" href="tel:+34922235203">{{ i_tel }}922 235 203</a>
+    <a class="btn btn-line" href="https://wa.me/34667420381" target="_blank" rel="noopener">{{ i_wa }}WhatsApp</a>
+  </div>
+</div></div></section>
+
+</main>

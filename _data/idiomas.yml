@@ -1,0 +1,198 @@
+# Textos comunes de la web en cada idioma (cabecera, pie, artículos, blog y feeds).
+# La clave es el «lang» de cada página: es (raíz), en, de y nl (flamenco: html nl-BE).
+# «m: true» = el enlace va a la web matriz (en su versión española o inglesa).
+es:
+  dir: ""
+  html: "es"
+  locale: "es_ES"
+  marca: "Retuerto y Asociados, Correduría de Seguros"
+  web: "Seguros en Tenerife para vivir e invertir · Retuerto y Asociados"
+  blog_nombre: "Blog de seguros en Tenerife para residentes, propietarios e inversores · Retuerto y Asociados"
+  blog_desc: "Artículos sobre seguros para quien vive, compra o invierte en Tenerife, de Retuerto y Asociados, correduría de seguros en Santa Cruz de Tenerife desde 1992."
+  inicio: "Inicio"
+  volver: "Volver al blog"
+  leer: "Leer"
+  publicado: "Publicado el"
+  actualizado: "Actualizado el"
+  meses: "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre"
+  presupuesto: "Pedir presupuesto"
+  cta_vivir: "¿Te mudas a Tenerife? Ordenamos tus seguros"
+  cta_propiedad: "¿Inviertes o tienes propiedades en Tenerife? Revisamos sus seguros"
+  cta_texto: "Cuéntanos tu caso y te enviamos una comparativa a medida, sin compromiso y sin coste."
+  wa_vivir: "Hola, os escribo desde tenerifeseguros.com. Me mudo a Tenerife y quiero información sobre seguros."
+  wa_propiedad: "Hola, os escribo desde tenerifeseguros.com. Tengo o voy a comprar una propiedad en Tenerife y quiero información sobre seguros."
+  compartir: { t: "Comparte esta página", wa: "Compartir por WhatsApp", li: "Compartir en LinkedIn", fb: "Compartir en Facebook", mail: "Compartir por correo", mail_t: "Correo", copiar: "Copiar enlace", ok: "Enlace copiado" }
+en:
+  dir: "/en"
+  html: "en"
+  locale: "en_GB"
+  marca: "Retuerto y Asociados, Insurance Brokers"
+  web: "Insurance in Tenerife for living and investing · Retuerto y Asociados"
+  blog_nombre: "Insurance in Tenerife blog for residents, owners and investors · Retuerto y Asociados"
+  blog_desc: "Articles on insurance for people who live, buy or invest in Tenerife, by Retuerto y Asociados, insurance brokers in Santa Cruz de Tenerife since 1992."
+  inicio: "Home"
+  volver: "Back to the blog"
+  leer: "Read"
+  publicado: "Published on"
+  actualizado: "Updated on"
+  meses: "January,February,March,April,May,June,July,August,September,October,November,December"
+  presupuesto: "Request a quote"
+  cta_vivir: "Moving to Tenerife? Let us sort out your insurance"
+  cta_propiedad: "Investing in Tenerife or already own property here? Let us review the cover"
+  cta_texto: "Tell us about your situation and we will send you a tailored comparison, with no obligation and at no cost."
+  wa_vivir: "Hello, I am writing from tenerifeseguros.com. I am moving to Tenerife and would like information about insurance."
+  wa_propiedad: "Hello, I am writing from tenerifeseguros.com. I own or plan to buy property in Tenerife and would like information about insurance."
+  compartir: { t: "Share this page", wa: "Share on WhatsApp", li: "Share on LinkedIn", fb: "Share on Facebook", mail: "Share by email", mail_t: "Email", copiar: "Copy link", ok: "Link copied" }
+  horario: "Mon–Thu 9–16 · Fri 9–15 | August Mon–Fri 9–14"
+  ecliente: "e-Client login"
+  ecliente_corto: "e-Client"
+  abrir: "Open menu"
+  navegacion: "Main navigation"
+  mas: "More"
+  arriba: "Back to top"
+  wa: "Message us on WhatsApp"
+  desarrollo: "Developed by"
+  pie_blog: "Latest from our blog"
+  pie_texto: "Insurance for people who live or invest in Tenerife. A website by Retuerto y Asociados, brokers in Santa Cruz de Tenerife since 1992. We represent the insured and their interests, not the insurer."
+  legal: "Copyright © 2026 Retuerto y Asociados, Correduría de Seguros. D.G.S.F.P. Reg. No. J-2690 - Professional Liability and Surety insurance under art. 27, Law 26/2006 - Ricardo Retuerto Correduría de Seguros S.L. B-38965463."
+  menu:
+    - { t: "Home", u: "index.html" }
+    - { t: "About us", u: "conocenos.html", m: true }
+    - { t: "Individuals", u: "particulares.html", m: true }
+    - { t: "Shops", u: "comercios-autonomos.html", m: true }
+    - { t: "Businesses", u: "empresas.html", m: true }
+    - { t: "Specialty", u: "especiales.html", m: true }
+    - { t: "Blog", u: "blog/" }
+    - { t: "Assistance", u: "asistencia.html", m: true }
+    - { t: "Contact", u: "contacto.html", m: true }
+  pie:
+    - t: "Direct access"
+      e:
+        - { t: "Home insurance", u: "seguro-hogar-particulares.html", m: true }
+        - { t: "Health insurance", u: "seguro-salud-particulares.html", m: true }
+        - { t: "Car insurance", u: "seguro-auto-particulares.html", m: true }
+        - { t: "Unpaid rent insurance", u: "seguro-impago-alquiler-particulares.html", m: true }
+        - { t: "Holiday rental insurance", u: "seguro-alquiler-vacacional-particulares.html", m: true }
+        - { t: "Title insurance", u: "seguro-titulo-propiedad-esp-particulares.html", m: true }
+        - { t: "Medical provider directories", u: "cuadros-medicos.html", m: true }
+        - { t: "Insurance glossary", u: "diccionario-de-seguros.html", m: true }
+  legales:
+    - { t: "Legal notice", u: "aviso-legal.html" }
+    - { t: "Privacy", u: "politica-de-privacidad.html" }
+    - { t: "Cookies", u: "cookies.html" }
+    - { t: "Transparency", u: "politica-de-transparencia.html" }
+    - { t: "Pre-contract information", u: "informacion-previa-a-facilitar-al-cliente.html" }
+de:
+  dir: "/de"
+  html: "de"
+  locale: "de_DE"
+  marca: "Retuerto y Asociados, Versicherungsmakler"
+  web: "Versicherungen auf Teneriffa: Leben und investieren · Retuerto y Asociados"
+  blog_nombre: "Blog zu Versicherungen auf Teneriffa für Auswanderer, Eigentümer und Investoren · Retuerto y Asociados"
+  blog_desc: "Artikel zu Versicherungen für alle, die auf Teneriffa leben, kaufen oder investieren, von Retuerto y Asociados, Versicherungsmakler in Santa Cruz de Tenerife seit 1992."
+  inicio: "Startseite"
+  volver: "Zurück zum Blog"
+  leer: "Weiterlesen"
+  publicado: "Veröffentlicht am"
+  actualizado: "Aktualisiert am"
+  meses: "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember"
+  presupuesto: "Angebot anfordern"
+  cta_vivir: "Sie ziehen nach Teneriffa? Wir bringen Ihre Versicherungen in Ordnung"
+  cta_propiedad: "Sie investieren auf Teneriffa oder besitzen hier Immobilien? Wir prüfen den Schutz"
+  cta_texto: "Schildern Sie uns Ihre Situation, und Sie erhalten einen passenden Vergleich, unverbindlich und ohne Kosten."
+  wa_vivir: "Guten Tag, ich schreibe Ihnen über tenerifeseguros.com. Ich ziehe nach Teneriffa und möchte Informationen zu Versicherungen."
+  wa_propiedad: "Guten Tag, ich schreibe Ihnen über tenerifeseguros.com. Ich besitze oder kaufe eine Immobilie auf Teneriffa und möchte Informationen zu Versicherungen."
+  compartir: { t: "Diese Seite teilen", wa: "Über WhatsApp teilen", li: "Auf LinkedIn teilen", fb: "Auf Facebook teilen", mail: "Per E-Mail teilen", mail_t: "E-Mail", copiar: "Link kopieren", ok: "Link kopiert" }
+  horario: "Mo–Do 9–16 · Fr 9–15 | August Mo–Fr 9–14"
+  ecliente: "Kundenbereich e-Client"
+  ecliente_corto: "e-Client"
+  abrir: "Menü öffnen"
+  navegacion: "Hauptnavigation"
+  mas: "Mehr"
+  arriba: "Nach oben"
+  wa: "Schreiben Sie uns über WhatsApp"
+  desarrollo: "Entwickelt von"
+  pie_blog: "Neu im Blog"
+  pie_texto: "Versicherungen für alle, die auf Teneriffa leben oder investieren. Eine Website von Retuerto y Asociados, Versicherungsmakler in Santa Cruz de Tenerife seit 1992. Wir vertreten die Versicherten und ihre Interessen, nicht die Versicherungsgesellschaft."
+  legal: "Copyright © 2026 Retuerto y Asociados, Correduría de Seguros. D.G.S.F.P.-Registernr. J-2690 - Berufshaftpflicht- und Kautionsversicherung gemäß Art. 27, Gesetz 26/2006 - Ricardo Retuerto Correduría de Seguros S.L. B-38965463."
+  menu:
+    - { t: "Startseite", u: "index.html" }
+    - { t: "Nach Teneriffa ziehen", u: "index.html#leben" }
+    - { t: "Investieren & Eigentum", u: "index.html#investieren" }
+    - { t: "Blog", u: "blog/" }
+    - { t: "Angebot", u: "index.html#presupuesto" }
+    - { t: "Über uns (EN)", u: "conocenos.html", m: true }
+    - { t: "Kontakt (EN)", u: "contacto.html", m: true }
+  pie:
+    - t: "Versicherungen und Service (auf Englisch)"
+      e:
+        - { t: "Krankenversicherung", u: "seguro-salud-particulares.html", m: true }
+        - { t: "Wohngebäude und Hausrat", u: "seguro-hogar-particulares.html", m: true }
+        - { t: "Mietausfall", u: "seguro-impago-alquiler-particulares.html", m: true }
+        - { t: "Ferienvermietung", u: "seguro-alquiler-vacacional-particulares.html", m: true }
+        - { t: "Autoversicherung", u: "seguro-auto-particulares.html", m: true }
+        - { t: "Alle Versicherungen für Privatkunden", u: "particulares.html", m: true }
+        - { t: "Notrufnummern der Gesellschaften", u: "telefonos-de-asistencia.html", m: true }
+  legales:
+    - { t: "Rechtliche Hinweise", u: "aviso-legal.html" }
+    - { t: "Datenschutz", u: "politica-de-privacidad.html" }
+    - { t: "Cookies", u: "cookies.html" }
+    - { t: "Transparenz", u: "politica-de-transparencia.html" }
+    - { t: "Vorvertragliche Information", u: "informacion-previa-a-facilitar-al-cliente.html" }
+nl:
+  dir: "/nl"
+  html: "nl-BE"
+  locale: "nl_BE"
+  marca: "Retuerto y Asociados, Verzekeringsmakelaar"
+  web: "Verzekeringen op Tenerife: wonen en investeren · Retuerto y Asociados"
+  blog_nombre: "Blog over verzekeringen op Tenerife voor inwoners, eigenaars en investeerders · Retuerto y Asociados"
+  blog_desc: "Artikels over verzekeringen voor wie op Tenerife woont, koopt of investeert, van Retuerto y Asociados, verzekeringsmakelaar in Santa Cruz de Tenerife sinds 1992."
+  inicio: "Startpagina"
+  volver: "Terug naar de blog"
+  leer: "Lees meer"
+  publicado: "Gepubliceerd op"
+  actualizado: "Bijgewerkt op"
+  meses: "januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december"
+  presupuesto: "Offerte aanvragen"
+  cta_vivir: "Verhuist u naar Tenerife? Wij zetten uw verzekeringen op orde"
+  cta_propiedad: "Investeert u op Tenerife of hebt u er een eigendom? Wij bekijken de dekking"
+  cta_texto: "Vertel ons uw situatie en u krijgt een vergelijking op maat, vrijblijvend en kosteloos."
+  wa_vivir: "Goeiedag, ik contacteer u via tenerifeseguros.com. Ik verhuis naar Tenerife en had graag informatie over verzekeringen."
+  wa_propiedad: "Goeiedag, ik contacteer u via tenerifeseguros.com. Ik heb of koop een eigendom op Tenerife en had graag informatie over verzekeringen."
+  compartir: { t: "Deel deze pagina", wa: "Delen via WhatsApp", li: "Delen op LinkedIn", fb: "Delen op Facebook", mail: "Delen via e-mail", mail_t: "E-mail", copiar: "Link kopiëren", ok: "Link gekopieerd" }
+  horario: "Ma–do 9–16 u. · Vr 9–15 u. | Augustus ma–vr 9–14 u."
+  ecliente: "Klantenzone e-Client"
+  ecliente_corto: "e-Client"
+  abrir: "Menu openen"
+  navegacion: "Hoofdnavigatie"
+  mas: "Meer"
+  arriba: "Naar boven"
+  wa: "Stuur ons een WhatsApp-bericht"
+  desarrollo: "Ontwikkeld door"
+  pie_blog: "Laatste blogartikels"
+  pie_texto: "Verzekeringen voor wie op Tenerife woont of investeert. Een website van Retuerto y Asociados, verzekeringsmakelaar in Santa Cruz de Tenerife sinds 1992. Wij vertegenwoordigen de verzekerde en zijn belangen, niet de verzekeraar."
+  legal: "Copyright © 2026 Retuerto y Asociados, Correduría de Seguros. D.G.S.F.P.-reg.nr. J-2690 - Beroepsaansprakelijkheids- en borgtochtverzekering volgens art. 27, wet 26/2006 - Ricardo Retuerto Correduría de Seguros S.L. B-38965463."
+  menu:
+    - { t: "Startpagina", u: "index.html" }
+    - { t: "Verhuizen naar Tenerife", u: "index.html#wonen" }
+    - { t: "Investeren & eigendom", u: "index.html#investeren" }
+    - { t: "Blog", u: "blog/" }
+    - { t: "Offerte", u: "index.html#presupuesto" }
+    - { t: "Over ons (EN)", u: "conocenos.html", m: true }
+    - { t: "Contact (EN)", u: "contacto.html", m: true }
+  pie:
+    - t: "Verzekeringen en service (in het Engels)"
+      e:
+        - { t: "Ziekteverzekering", u: "seguro-salud-particulares.html", m: true }
+        - { t: "Woningverzekering", u: "seguro-hogar-particulares.html", m: true }
+        - { t: "Huurachterstand", u: "seguro-impago-alquiler-particulares.html", m: true }
+        - { t: "Vakantieverhuur", u: "seguro-alquiler-vacacional-particulares.html", m: true }
+        - { t: "Autoverzekering", u: "seguro-auto-particulares.html", m: true }
+        - { t: "Alle verzekeringen voor particulieren", u: "particulares.html", m: true }
+        - { t: "Noodnummers van de verzekeraars", u: "telefonos-de-asistencia.html", m: true }
+  legales:
+    - { t: "Juridische kennisgeving", u: "aviso-legal.html" }
+    - { t: "Privacy", u: "politica-de-privacidad.html" }
+    - { t: "Cookies", u: "cookies.html" }
+    - { t: "Transparantie", u: "politica-de-transparencia.html" }
+    - { t: "Precontractuele informatie", u: "informacion-previa-a-facilitar-al-cliente.html" }

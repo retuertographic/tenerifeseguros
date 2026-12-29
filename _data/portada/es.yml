@@ -1,0 +1,121 @@
+hero:
+  eyebrow: "Seguros en Tenerife · Vivir e invertir"
+  h1: "Vengas a vivir o a invertir en Tenerife, con tus seguros en orden"
+  lead: "Residencia, coche y familia si te mudas. Viviendas, edificios, alquileres y negocio si inviertes. Como corredores comparamos varias compañías y te lo explicamos sin tecnicismos, representándote a ti y no a la aseguradora."
+  b1: "Vengo a vivir"
+  b2: "Invierto o tengo propiedades"
+  respaldo: "Tu mejor respaldo"
+  stats:
+    - { b: "34+", s: "años asesorando en seguros" }
+    - { b: "En la isla", s: "oficina en Santa Cruz de Tenerife" }
+    - { b: "Varias compañías", s: "comparadas para tu caso" }
+    - { b: "Sin coste", s: "por nuestro asesoramiento" }
+entradas:
+  h2: "¿Qué te trae a Tenerife?"
+  p: "No necesita lo mismo quien se instala con su familia que quien compra un piso para alquilarlo. Elige tu caso y empieza por lo que te toca."
+  items:
+    - foto: "res-mudarte"
+      alt: "Un hombre y una mujer sonrientes cargan cajas en una casa"
+      eyebrow: "Vengo a vivir"
+      h3: "Me mudo a la isla"
+      p: "Cambias de casa y también de sistema: otra normativa, otras compañías y, a veces, otro idioma."
+      lista: ["Salud válida para tramitar la residencia", "Coche, matrícula y carné extranjero", "Vivienda en propiedad o en alquiler", "Vida, decesos con repatriación y mascotas"]
+    - foto: "res-invertir"
+      alt: "Vista aérea de la playa de Las Teresitas y San Andrés, en Santa Cruz de Tenerife"
+      propiedad: true
+      eyebrow: "Invierto o tengo propiedades"
+      h3: "Compro, alquilo o gestiono inmuebles"
+      p: "Vivas aquí o en otro país, se trata de proteger lo que tienes en Canarias y los ingresos que genera."
+      lista: ["Pisos, casas y edificios completos", "Impago de alquiler y daños del inquilino", "Obras y reformas antes de alquilar o vender", "Responsabilidad civil del propietario y de tu empresa"]
+bloques: ["vivir", "invertir", "quien"]
+vivir:
+  id: "vivir"
+  grid: "g4"
+  eyebrow: "Vengo a vivir"
+  h2: "¿Qué hay que asegurar al mudarse a Tenerife?"
+  p: "No hace falta contratarlo todo el primer día. Estas son las cuatro cosas que más dudas y más disgustos dan a quien acaba de llegar."
+  cards:
+    - { u: "seguro-de-salud-para-residencia-en-espana", foto: "res-salud-residencia", alt: "Médica de pelo corto conversa con un paciente en su consulta", h3: "Salud para la residencia", p: "Una póliza que cumpla lo que piden el consulado o extranjería, con su certificado.", more: "Qué debe cumplir" }
+    - { u: "traer-tu-coche-a-tenerife-seguro-y-matricula", foto: "res-traer-coche", alt: "Mujer junto a un coche con la puerta abierta mira el mar", h3: "Tu coche en la isla", p: "Barco, matrícula, carné extranjero y tus años sin partes: que no quede ni un día sin cubrir.", more: "Cómo traerlo" }
+    - { u: "seguro-de-hogar-al-comprar-casa-en-tenerife", foto: "res-comprar-casa", alt: "Balcón blanco con flores rojas en Puerto de la Cruz, Tenerife", h3: "Tu nueva vivienda", p: "Compres o alquiles, protege lo tuyo y los daños que puedas causar desde el primer día.", more: "Cómo asegurarla" }
+    - { u: "volcan-temporales-y-consorcio-de-compensacion-de-seguros", foto: "res-volcan", alt: "Montaña volcánica sobre un extenso pinar bajo un cielo despejado", h3: "Volcán y temporales", p: "Quién paga los daños extraordinarios y por qué hace falta tener una póliza en vigor.", more: "Quién paga" }
+invertir:
+  id: "invertir"
+  grid: "g3-blog"
+  eyebrow: "Invierto o tengo propiedades"
+  h2: "Seguros para inversores y propietarios"
+  p: "Un inmueble es un activo y también una fuente de responsabilidades. Estas guías siguen el recorrido de una inversión, de la compra al alquiler."
+  cards:
+    - { u: "invertir-en-vivienda-en-tenerife-seguros", foto: "res-invertir", alt: "Vista aérea de la playa de Las Teresitas y San Andrés, en Santa Cruz de Tenerife", h3: "Invertir en vivienda", p: "Los seguros que protegen la operación antes de firmar, al firmar y después.", more: "Ver el recorrido" }
+    - { u: "comprar-un-edificio-o-varios-pisos-una-poliza-o-varias", foto: "res-edificio", alt: "Fachada de un edificio residencial con balcones", h3: "Un edificio o varios pisos", p: "Cuándo conviene una póliza única y cuándo una por vivienda.", more: "Comparar opciones" }
+    - { u: "comprar-para-alquilar-impago-danos-y-responsabilidad-civil", foto: "res-comprar-alquilar", alt: "Entrega de las llaves de un piso a sus nuevos ocupantes", h3: "Comprar para alquilar", p: "Impago, daños y responsabilidad civil: tres riesgos distintos, tres respuestas.", more: "Proteger la renta" }
+    - { u: "reformar-antes-de-alquilar-o-vender-seguro-de-la-obra", foto: "res-reforma", alt: "Operario con casco amarillo mide una pared en una vivienda en obras", h3: "Reformar antes de alquilar o vender", p: "Qué cubre tu póliza durante la obra y qué debe cubrir la del contratista.", more: "Antes de empezar" }
+    - { u: "casa-en-tenerife-sin-ser-residente-como-asegurarla-a-distancia", foto: "res-no-residente", alt: "Casas y palmeras junto a un puerto deportivo, con acantilados al fondo", h3: "Casa en Tenerife sin ser residente", p: "Cómo asegurar y atender tu propiedad cuando vives a miles de kilómetros.", more: "Gestionar a distancia" }
+    - { u: "abrir-una-empresa-en-canarias-seguros-del-primer-ano", foto: "res-empresa", alt: "Mujer con delantal cuelga el cartel de abierto en la puerta de su local", h3: "Abrir una empresa en Canarias", p: "Qué seguros son obligatorios, cuáles te pedirán y cuáles sostienen el negocio.", more: "El primer año" }
+  nota: "¿Te preocupa un caso concreto? Tenemos webs dedicadas al <a href=\"https://seguroinquilinos.com/\">seguro para inquilinos</a>, y más información sobre <a href=\"MATRIZ/seguro-impago-alquiler-particulares.html\">impago de alquiler</a> y <a href=\"MATRIZ/seguro-titulo-propiedad-esp-particulares.html\">seguro de título de propiedad</a>."
+quien:
+  id: "tu-caso"
+  grid: "g3-blog"
+  eyebrow: "Cada situación tiene sus matices"
+  h2: "¿De dónde vienes y con quién?"
+  p: "El origen y la familia cambian el orden de las cosas. Busca el caso que más se parece al tuyo."
+  cards:
+    - { u: "documentos-para-contratar-un-seguro-nie-y-empadronamiento", foto: "res-documentos", alt: "Pasaporte y lápiz sobre un formulario, junto a un ordenador portátil", h3: "Vienes de otro país", p: "Tu carné, tu póliza de origen y tus papeles tienen plazos en cuanto eres residente aquí. Te ayudamos a llegar con el documento correcto.", more: "Qué te piden" }
+    - { u: "mudanza-a-tenerife-quien-responde-si-algo-se-rompe", foto: "res-mudanza", alt: "Hombre con una tableta junto a una furgoneta cargada de cajas", h3: "Vienes de la península", p: "Conoces las compañías, pero no la isla: muebles que viajan en barco, azoteas planas, calima y barrancos.", more: "La mudanza" }
+    - { u: "sanidad-publica-o-seguro-privado-al-llegar-a-tenerife", foto: "res-sanidad", alt: "Dos personas mayores esperan sentadas junto a la recepción de una clínica", h3: "En familia, a teletrabajar o a jubilarte", p: "Pediatra cerca, ingresos si estás de baja y límites de edad en salud. Cada etapa pide algo distinto.", more: "Pública o privada" }
+corredor:
+  eyebrow: "Lo que debes saber sobre"
+  h2: "Lo que realmente es un Corredor de Seguros"
+  p: ["El corredor es el experto que media entre la compañía aseguradora y el cliente, representando al asegurado y a sus intereses, y no a la aseguradora en exclusiva.", "Somos profesionales legalmente habilitados para asesorar con independencia e imparcialidad respecto de las entidades aseguradoras."]
+  b: "Conócenos"
+  checks:
+    - { b: "Comparamos el mercado", s: "Asesoramiento basado en un análisis objetivo de contratos de un número suficiente de entidades aseguradoras." }
+    - { b: "No te cuesta nada", s: "Al corredor le remunera la aseguradora en forma de comisiones. En principio, el servicio no tiene coste para el cliente." }
+    - { b: "Nos ocupamos de todo", s: "Desde la contratación hasta el siniestro, si se produce." }
+    - { b: "Defendemos tus intereses", s: "Ante la compañía, del mismo modo que lo haría un abogado." }
+blog:
+  h2: "Lo último en nuestro Blog"
+  p: "Guías para quien se instala, compra o alquila en Tenerife: papeles, vivienda, obras, alquiler y lo que hace distinta a la isla."
+  b: "Ver todo el blog"
+mitos:
+  eyebrow: "Pensamientos equivocados"
+  h2: "Lo que se suele creer y lo que de verdad ocurre"
+  p: "Seis ideas que oímos a menudo a quien llega o invierte en la isla y que pueden salir caras."
+  items:
+    - { f: "«El seguro de mi país me cubre aquí.»", r: "Muchas pólizas cubren viajes y estancias temporales, no un cambio de residencia ni una casa en otro país. Pide a tu aseguradora una respuesta por escrito." }
+    - { f: "«Si el volcán destruye mi casa, paga el Estado.»", r: "Paga el Consorcio de Compensación de Seguros, pero solo si tienes una póliza en vigor sobre lo dañado. Sin seguro quedan las ayudas públicas, si las hay." }
+    - { f: "«Aseguro la casa por lo que me costó.»", r: "El precio de compra incluye el suelo, que no se quema. En el continente se asegura lo que costaría reconstruir la vivienda: puede ser menos de lo que pagaste, o más." }
+    - { f: "«El seguro de la comunidad ya cubre mi piso.»", r: "Cubre sobre todo el edificio y lo común. Tus reformas, tu mobiliario, tu responsabilidad como propietario y la renta que cobras suelen quedar fuera." }
+    - { f: "«La fianza me protege del inquilino.»", r: "La fianza es limitada y se devuelve al final. Un impago largo o un daño serio puede superarla con facilidad: para eso existen seguros específicos." }
+    - { f: "«La hipoteca me obliga a usar los seguros del banco.»", r: "El banco puede pedir un seguro de daños, pero debe aceptar el de otra compañía con garantías equivalentes. Lo que puedes perder es una rebaja en el interés: hay que hacer la cuenta." }
+faq:
+  h2: "Preguntas frecuentes"
+  items:
+    - { q: "¿Puedo contratar un seguro antes de llegar a Tenerife?", a: "En muchos casos, sí. El seguro de salud suele contratarse antes, precisamente para tramitar la residencia, y el de hogar puede empezar el día de la firma. La documentación se puede enviar y firmar a distancia." }
+    - { q: "¿Y si todavía no tengo NIE?", a: "Depende del seguro y de la compañía: algunas aceptan el pasaporte y actualizan el dato después, y otras no. Te lo contamos en <a href=\"blog/documentos-para-contratar-un-seguro-nie-y-empadronamiento/\">qué documentos piden para contratar un seguro</a>." }
+    - { q: "¿Cuánto tiempo puedo conducir con mi carné extranjero?", a: "Los permisos de la Unión Europea valen mientras estén en vigor, con matices si no tienen fecha de caducidad. Los de otros países sirven seis meses como máximo desde que adquieres la residencia normal. Lo explicamos en <a href=\"blog/seguro-de-coche-con-carnet-extranjero/\">seguro de coche con carné extranjero</a>." }
+    - { q: "¿Puedo asegurar mi casa de Tenerife si no vivo en España?", a: "Sí. No hace falta ser residente para asegurar un inmueble que está aquí. Lo importante es declarar que no es tu vivienda habitual y cuánto tiempo pasa vacía. Más en <a href=\"blog/casa-en-tenerife-sin-ser-residente-como-asegurarla-a-distancia/\">casa en Tenerife sin ser residente</a>." }
+    - { q: "Tengo varios pisos: ¿una póliza o varias?", a: "Depende de si forman un edificio completo, de su uso y de a nombre de quién están. Lo comparamos en <a href=\"blog/comprar-un-edificio-o-varios-pisos-una-poliza-o-varias/\">comprar un edificio o varios pisos</a>." }
+    - { q: "¿Cuánto cuesta el asesoramiento del corredor?", a: "Al corredor le remunera la aseguradora en forma de comisiones, así que, en principio, nuestro servicio no tiene coste para ti. Te damos el precio y las coberturas por escrito y decides tú." }
+form:
+  h2: "Cuéntanos tu caso y te preparamos un presupuesto"
+  p: "Te enviamos una comparativa con las opciones que encajan contigo, el mejor respaldo para la decisión correcta. Para afinar desde el primer mensaje, dinos:"
+  datos:
+    - { b: "Si vienes a vivir", s: "Cuándo llegas, a qué municipio, cuántos sois y si traes coche." }
+    - { b: "Si inviertes o tienes propiedades", s: "Qué inmueble es, dónde está, qué uso tiene (vacío, alquiler, vacacional) y si habrá obras." }
+    - { b: "Sin compromiso y sin coste", s: "Te damos el precio y las coberturas; decides tú." }
+  eyebrow: "Te atenderá un especialista"
+  titulo: "¿Qué preguntas tienes?"
+  texto: "Te respondemos con un presupuesto y una comparativa a medida."
+  alt: "¿No ves el formulario?"
+  alt_b: "Ábrelo en una ventana nueva"
+  nota: "¿Prefieres hablar? Llámanos al <a href=\"tel:+34922235203\">922 235 203</a> o escríbenos por WhatsApp al 667 420 381."
+panel:
+  h2: "¿Ya eres cliente?"
+  p: "Desde tu área privada e-cliente puedes consultar pólizas y recibos y comunicar un siniestro a cualquier hora."
+indice:
+  h1: "Blog de seguros para vivir e invertir en Tenerife"
+  p: "Lo que conviene saber si te mudas, compras o alquilas en la isla: qué asegurar, qué papeles hacen falta y qué puede esperar."
+  mas: "Más artículos sobre seguros en Retuerto y Asociados"
+  panel: "¿Te resolvemos una duda concreta?"
+  panel_p: "Escríbenos y te contestamos sin tecnicismos."

@@ -1,0 +1,127 @@
+{%- comment -%} Portada en cualquier idioma: la maquetación está aquí y los textos en _data/portada/<lang>.yml. {%- endcomment -%}
+{% include iconos.html %}{%- assign lx = site.data.idiomas[page.lang] -%}{%- assign P = site.data.portada[page.lang] -%}{%- assign img = site.baseurl | append: "/assets/img/" -%}
+{%- if page.lang == "es" -%}{%- assign matriz_l = site.matriz -%}{%- else -%}{%- assign matriz_l = site.matriz | append: "/en" -%}{%- endif -%}
+{%- capture wa_vivir -%}https://wa.me/34667420381?text={{ lx.wa_vivir | url_encode | replace: '+', '%20' }}{%- endcapture -%}
+{%- capture wa_prop -%}https://wa.me/34667420381?text={{ lx.wa_propiedad | url_encode | replace: '+', '%20' }}{%- endcapture -%}
+<main>
+
+<div class="hero"><picture class="foto-fondo"><source media="(max-width:700px)" srcset="{{ img }}res-hero-400.webp 400w, {{ img }}res-hero-800.webp 800w" sizes="100vw"><img src="{{ img }}res-hero-cab-1280.webp" srcset="{{ img }}res-hero-cab-1280.webp 1280w, {{ img }}res-hero-cab-1920.webp 1920w" sizes="100vw" width="1920" height="800" alt="" style="object-position:60% 50%" fetchpriority="high" decoding="async"></picture><div class="wrap">
+  <span class="eyebrow">{{ P.hero.eyebrow }}</span>
+  <h1>{{ P.hero.h1 }}</h1>
+  <p class="lead">{{ P.hero.lead }}</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="#{{ P.vivir.id }}">{{ P.hero.b1 }}</a>
+    <a class="btn btn-line" href="#{{ P.invertir.id }}">{{ P.hero.b2 }}</a>
+  </div>
+  <span class="respaldo">{{ P.hero.respaldo }}</span>
+  <div class="hero-stats">{% for s in P.hero.stats %}
+    <div><b>{{ s.b }}</b><span>{{ s.s }}</span></div>{% endfor %}
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <div class="section-head">
+    <h2>{{ P.entradas.h2 }}</h2>
+    <p>{{ P.entradas.p }}</p>
+  </div>
+  <div class="grid g2">{% for e in P.entradas.items %}<div class="card con-foto">
+    <img class="card-foto" src="{{ img }}{{ e.foto }}-800.webp" srcset="{{ img }}{{ e.foto }}-400.webp 400w, {{ img }}{{ e.foto }}-800.webp 800w" sizes="(max-width:800px) 100vw, 600px" width="800" height="500" alt="{{ e.alt }}" loading="lazy" decoding="async">
+    <span class="eyebrow-dark">{{ e.eyebrow }}</span>
+    <h3 style="font-size:26px">{{ e.h3 }}</h3>
+    <p>{{ e.p }}</p>
+    <ul class="checks" style="margin:16px 0 20px">{% for c in e.lista %}
+      <li>{{ i_check }}<span>{{ c }}</span></li>{% endfor %}
+    </ul>
+    <div class="btn-par"><a class="btn btn-primary" href="#presupuesto">{{ i_correo }}{{ lx.presupuesto }}</a><a class="btn btn-ghost" href="{% if e.propiedad %}{{ wa_prop }}{% else %}{{ wa_vivir }}{% endif %}" target="_blank" rel="noopener">{{ i_wa }}WhatsApp</a></div>
+  </div>{% endfor %}</div>
+</div></section>
+
+{% for b in P.bloques %}{% assign S = P[b] %}<section{% cycle ' class="alt"', '' %} id="{{ S.id }}"><div class="wrap">
+  <div class="section-head">
+    <span class="eyebrow-dark">{{ S.eyebrow }}</span>
+    <h2>{{ S.h2 }}</h2>
+    <p>{{ S.p }}</p>
+  </div>
+  <div class="grid {{ S.grid }}">{% for c in S.cards %}<a class="card con-foto" href="blog/{{ c.u }}/">
+    <img class="card-foto" src="{{ img }}{{ c.foto }}-400.webp" srcset="{{ img }}{{ c.foto }}-400.webp 400w, {{ img }}{{ c.foto }}-800.webp 800w" sizes="(max-width:600px) 100vw, 400px" width="800" height="500" alt="{{ c.alt }}" loading="lazy" decoding="async">
+    <h3>{{ c.h3 }}</h3><p>{{ c.p }}</p>
+    <span class="more">{{ c.more }} {{ i_flecha }}</span>
+  </a>{% endfor %}</div>{% if S.nota %}
+  <p style="margin-top:22px;color:var(--muted)">{{ S.nota | replace: "MATRIZ", matriz_l }}</p>{% endif %}
+</div></section>
+
+{% endfor %}<section class="alt"><div class="wrap">
+  <div class="grid g2" style="align-items:start;gap:44px">
+    <div>
+      <span class="eyebrow-dark">{{ P.corredor.eyebrow }}</span>
+      <h2>{{ P.corredor.h2 }}</h2>{% for t in P.corredor.p %}
+      <p style="color:var(--muted)">{{ t }}</p>{% endfor %}
+      <a class="btn btn-ghost" href="{{ matriz_l }}/conocenos.html">{{ P.corredor.b }} {{ i_flecha }}</a>
+    </div>
+    <ul class="checks">{% for c in P.corredor.checks %}
+      <li>{{ i_check }}<span><b>{{ c.b }}</b>{{ c.s }}</span></li>{% endfor %}
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head">
+    <h2>{{ P.blog.h2 }}</h2>
+    <p>{{ P.blog.p }}</p>
+  </div>
+  <div class="grid g3-blog">{% include ultimos-articulos.html lang=page.lang n=6 %}</div>
+  <div style="margin-top:26px"><a class="btn btn-ghost" href="blog/">{{ P.blog.b }} {{ i_flecha }}</a></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="section-head">
+    <span class="eyebrow-dark">{{ P.mitos.eyebrow }}</span>
+    <h2>{{ P.mitos.h2 }}</h2>
+    <p>{{ P.mitos.p }}</p>
+  </div>
+  <div class="grid g3-blog">{% for m in P.mitos.items %}
+    <div class="mito"><p class="mito-falso">{{ m.f }}</p><p class="mito-real">{{ m.r }}</p></div>{% endfor %}
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head"><h2>{{ P.faq.h2 }}</h2></div>
+  <div class="faq">{% for f in P.faq.items %}<details class="faq-item">
+  <summary>{{ f.q }}</summary>
+  <div class="faq-r"><p>{{ f.a }}</p></div>
+</details>{% endfor %}</div>
+</div></section>
+
+<section class="alt" id="presupuesto"><div class="wrap"><div class="grid g2" style="gap:44px;align-items:start">
+  <div>
+    <h2>{{ P.form.h2 }}</h2>
+    <p class="entradilla">{{ P.form.p }}</p>
+    <ul class="checks" style="margin-top:18px">{% for c in P.form.datos %}
+      <li>{{ i_check }}<span><b>{{ c.b }}</b>{{ c.s }}</span></li>{% endfor %}
+    </ul>
+    <div class="btn-par" style="margin-top:24px">
+      <a class="btn btn-navy" href="tel:+34922235203">{{ i_tel }}922 235 203</a>
+      <a class="btn btn-ghost" href="https://wa.me/34667420381" target="_blank" rel="noopener">{{ i_wa }}WhatsApp</a>
+    </div>
+  </div>
+  <div class="card form-card" id="escribenos">
+  <span class="eyebrow-dark">{{ P.form.eyebrow }}</span>
+  <h2 style="font-size:24px">{{ P.form.titulo }}</h2>
+  <p style="color:var(--muted);font-size:15px">{{ P.form.texto }}</p>
+  <div class="crm-form" data-formulario-crm></div>
+  <p class="crm-form-alt">{{ P.form.alt }} <a href="https://crmapi.retuertographicdesign.com/form/{% if page.lang == "es" %}9c7232b5-f6ad-3c11-94fa-fe12a752629e{% else %}1b1c1891-7aec-30ef-9ca7-a836dccc12a9{% endif %}" target="_blank" rel="noopener">{{ P.form.alt_b }}</a>.</p>
+  <div class="note" style="margin-top:18px"><p>{{ P.form.nota }}</p></div>
+</div>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="panel">
+  <h2>{{ P.panel.h2 }}</h2>
+  <p>{{ P.panel.p }}</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="#presupuesto">{{ i_correo }}{{ lx.presupuesto }}</a>
+    <a class="btn btn-line" href="tel:+34922235203">{{ i_tel }}922 235 203</a>
+    <a class="btn btn-line" href="https://usr20100599.ebroker.es/clientes/login" data-popup="e-cliente" target="_blank" rel="noopener noreferrer">{{ i_candado }}{{ lx.ecliente_corto | default: "e-cliente" }}</a>
+  </div>
+</div></div></section>
+
+</main>

@@ -1,0 +1,110 @@
+hero:
+  eyebrow: "Verzekeringen op Tenerife · Wonen en investeren"
+  h1: "Wonen of investeren op Tenerife: van bij de start goed verzekerd"
+  lead: "Inschrijving, auto en gezin als u verhuist. Appartementen, gebouwen, huurders en een zaak als u investeert. Als makelaar vergelijken wij verschillende verzekeraars en leggen we de verschillen helder uit. Wij vertegenwoordigen u, niet de verzekeraar."
+  b1: "Ik verhuis"
+  b2: "Ik investeer of heb er eigendom"
+  respaldo: "Uw beste ruggensteun"
+  stats:
+    - { b: "34+", s: "jaar advies over verzekeringen" }
+    - { b: "Op het eiland", s: "kantoor in Santa Cruz de Tenerife" }
+    - { b: "Vergeleken", s: "meerdere verzekeraars voor uw situatie" }
+    - { b: "Geen kosten", s: "voor ons advies" }
+entradas:
+  h2: "Wat brengt u naar Tenerife?"
+  p: "Een gezin dat zich hier vestigt, heeft iets anders nodig dan wie een appartement koopt om te verhuren. Kies uw situatie."
+  items:
+    - foto: "res-mudarte"
+      alt: "Een lachende man en vrouw dragen verhuisdozen een huis binnen"
+      eyebrow: "Ik verhuis"
+      h3: "Verhuizen naar het eiland"
+      p: "U verandert niet alleen van woning, maar ook van systeem: andere regels, andere verzekeraars en een andere taal."
+      lista: ["Ziekteverzekering die volstaat voor de inschrijving", "Auto, nummerplaat en Belgisch rijbewijs", "Eigen woning of huurwoning", "Leven, uitvaart met repatriëring en huisdieren"]
+    - foto: "res-invertir"
+      alt: "Luchtfoto van het strand Las Teresitas en San Andrés, Santa Cruz de Tenerife"
+      propiedad: true
+      eyebrow: "Ik investeer of heb er eigendom"
+      h3: "Kopen, verhuren en beheren"
+      p: "Of u nu hier woont of in Vlaanderen: het komt erop aan uw eigendom op de Canarische Eilanden en de inkomsten eruit te beschermen."
+      lista: ["Appartementen, huizen en volledige gebouwen", "Huurachterstand en schade door huurders", "Werken voor verhuur of verkoop", "Aansprakelijkheid als eigenaar en als onderneming"]
+bloques: ["vivir", "invertir"]
+vivir:
+  id: "wonen"
+  grid: "g4"
+  eyebrow: "Ik verhuis"
+  h2: "Wat verzekert u als u naar Tenerife verhuist?"
+  p: "U hoeft niet alles op de eerste dag te regelen. Deze punten zorgen voor de meeste vragen en de meeste onaangename verrassingen."
+  cards:
+    - { u: "verhuizen-naar-tenerife-welke-verzekeringen", foto: "res-mudarte", alt: "Een man en een vrouw dragen verhuisdozen een huis binnen", h3: "Waar begint u?", p: "Wat u vóór vertrek regelt, wat in de eerste weken en wat kan wachten.", more: "Bekijk de volgorde" }
+    - { u: "ziekteverzekering-voor-inschrijving-in-spanje", foto: "res-salud-residencia", alt: "Arts in gesprek met een patiënt", h3: "Ziekteverzekering", p: "Wat men vraagt bij de inschrijving en waarom de Europese kaart niet volstaat.", more: "De voorwaarden" }
+    - { u: "autoverzekering-met-belgisch-rijbewijs-in-spanje", foto: "res-carnet", alt: "Jonge man in geruit hemd aan het stuur", h3: "Rijbewijs en auto", p: "Hoelang uw Belgische rijbewijs geldt en hoe u uw schadevrije jaren bewijst.", more: "Bekijk uw situatie" }
+    - { u: "vulkaan-stormweer-en-consorcio-wie-betaalt", foto: "res-volcan", alt: "Vulkanische berg boven een uitgestrekt dennenbos", h3: "Vulkaan en stormweer", p: "Wie buitengewone schade betaalt en aan welke voorwaarde u moet voldoen.", more: "Wie betaalt" }
+invertir:
+  id: "investeren"
+  grid: "g3-blog"
+  eyebrow: "Ik investeer of heb er eigendom"
+  h2: "Verzekeringen voor investeerders en eigenaars"
+  p: "Vastgoed is een bezit en tegelijk een bron van aansprakelijkheid. Deze gidsen volgen een investering van aankoop tot verhuur."
+  cards:
+    - { u: "investeren-in-vastgoed-op-tenerife-verzekeringen", foto: "res-invertir", alt: "Luchtfoto van het strand Las Teresitas, Santa Cruz de Tenerife", h3: "Investeren in vastgoed", p: "Welke dekking telt vóór, bij en na de notaris.", more: "Stap voor stap" }
+    - { u: "appartementsgebouw-of-meerdere-appartementen-een-polis-of-meer", foto: "res-edificio", alt: "Gevel van een woongebouw met balkons", h3: "Een gebouw of meerdere appartementen", p: "Wanneer één polis zinvol is en wanneer elke woning een eigen polis nodig heeft.", more: "Vergelijk" }
+    - { u: "appartement-verhuren-op-tenerife-huurachterstand-schade-aansprakelijkheid", foto: "res-comprar-alquilar", alt: "Overhandiging van de sleutels van een appartement", h3: "Kopen om te verhuren", p: "Huurachterstand, schade en aansprakelijkheid: drie risico's, drie antwoorden.", more: "Bescherm de huur" }
+    - { u: "renoveren-voor-verhuur-of-verkoop-wie-verzekert-de-werken", foto: "res-reforma", alt: "Vakman met gele helm meet een muur op", h3: "Renoveren voor verhuur of verkoop", p: "Wat uw polis dekt tijdens de werken en wat de aannemer moet verzekeren.", more: "Voor de start" }
+    - { u: "tweede-verblijf-op-tenerife-verzekeren-als-niet-inwoner", foto: "res-no-residente", alt: "Huizen en palmbomen bij een jachthaven met kliffen erachter", h3: "Tweede verblijf als niet-inwoner", p: "Zo verzekert en beheert u uw eigendom vanuit België.", more: "Vanop afstand" }
+    - { u: "bedrijf-starten-op-de-canarische-eilanden-verzekeringen-eerste-jaar", foto: "res-empresa", alt: "Vrouw met schort hangt een bordje aan de winkeldeur", h3: "Een zaak starten", p: "Wat verplicht is, wat partners vragen en wat uw zaak overeind houdt.", more: "Het eerste jaar" }
+corredor:
+  eyebrow: "Goed om te weten"
+  h2: "Wat een Spaanse verzekeringsmakelaar doet"
+  p: ["Een agent werkt voor een verzekeraar. Een makelaar, in het Spaans corredor de seguros, werkt voor de klant: hij bekijkt de markt, adviseert de dekking en staat aan de kant van de verzekerde.", "Wij zijn ingeschreven bij de Spaanse toezichthouder DGSFP onder nummer J-2690."]
+  b: "Over ons (in het Engels)"
+  checks:
+    - { b: "Wij vergelijken de markt", s: "Ons advies steunt op een objectieve analyse van contracten van voldoende verzekeraars." }
+    - { b: "Het kost u niets", s: "De verzekeraar vergoedt de makelaar via een commissie. In principe zijn er geen kosten voor de klant." }
+    - { b: "Wij volgen alles op", s: "Van het afsluiten van de polis tot de afhandeling van een schadegeval." }
+    - { b: "Wij verdedigen uw belangen", s: "Tegenover de verzekeraar, wanneer het erop aankomt." }
+blog:
+  h2: "Nieuw op onze blog"
+  p: "Gidsen voor wie zich op Tenerife vestigt, er koopt of er verhuurt."
+  b: "Bekijk alle artikels"
+mitos:
+  eyebrow: "Hardnekkige misverstanden"
+  h2: "Wat men denkt en wat er echt gebeurt"
+  p: "Zes veronderstellingen die wij vaak horen en die u duur kunnen komen te staan."
+  items:
+    - { f: "“Mijn Belgische verzekering dekt mij hier ook.”", r: "Veel polissen dekken reizen en tijdelijke verblijven, maar geen verhuizing en geen huis in het buitenland. Vraag uw verzekeraar een schriftelijk antwoord." }
+    - { f: "“Als de vulkaan mijn huis vernielt, betaalt de staat.”", r: "Het Consorcio de Compensación de Seguros betaalt, maar alleen als u een geldige polis hebt voor wat beschadigd is. Anders rest hooguit overheidssteun." }
+    - { f: "“Ik verzeker het huis voor de aankoopprijs.”", r: "In die prijs zit ook de grond, en die brandt niet af. U verzekert de kosten van de heropbouw. Die kunnen lager of hoger liggen." }
+    - { f: "“De polis van de mede-eigendom dekt mijn appartement.”", r: "Die dekt vooral het gebouw en de gemeenschappelijke delen. Uw verbouwingen, meubels, aansprakelijkheid en huurinkomsten vallen er meestal buiten." }
+    - { f: "“De huurwaarborg beschermt mij tegen problemen met huurders.”", r: "De waarborg is beperkt. Een lange huurachterstand of zware schade overstijgt die snel. Daarvoor bestaan aparte verzekeringen." }
+    - { f: "“Door de hypotheek moet ik de verzekering van de bank nemen.”", r: "De bank mag een woningverzekering vragen, maar moet een gelijkwaardige polis van een andere verzekeraar aanvaarden. Mogelijk verliest u een rentekorting. Maak de rekening." }
+faq:
+  h2: "Veelgestelde vragen"
+  items:
+    - { q: "Kan ik een verzekering afsluiten vóór mijn aankomst?", a: "Vaak wel. De woningverzekering kan ingaan op de dag van de akte. Documenten kunt u digitaal bezorgen en ondertekenen." }
+    - { q: "Wat als ik nog geen NIE heb?", a: "Dat hangt af van de verzekering en de verzekeraar. Sommige aanvaarden een paspoort en vullen het nummer later aan, andere niet. Laat ons weten welke documenten u al hebt." }
+    - { q: "Kan ik mijn huis op Tenerife verzekeren als ik in België woon?", a: "Ja. U hoeft daarvoor geen inwoner van Spanje te zijn. Belangrijk is dat u aangeeft dat het niet uw hoofdverblijf is en hoelang het leegstaat. Meer in <a href=\"blog/tweede-verblijf-op-tenerife-verzekeren-als-niet-inwoner/\">een tweede verblijf verzekeren als niet-inwoner</a>." }
+    - { q: "Ik heb meerdere appartementen. Eén polis of meer?", a: "Dat hangt ervan af of ze een volledig gebouw vormen, hoe ze gebruikt worden en op wiens naam ze staan. Wij vergelijken beide opties in <a href=\"blog/appartementsgebouw-of-meerdere-appartementen-een-polis-of-meer/\">gebouw of meerdere appartementen</a>." }
+    - { q: "In welke taal zijn de contracten?", a: "Contracten van Spaanse verzekeraars zijn doorgaans in het Spaans. Vraag vóór u tekent wat gedekt is, wat uitgesloten is en wat u moet aangeven." }
+    - { q: "Wat kost uw advies?", a: "De verzekeraar vergoedt de makelaar via een commissie. In principe kost onze dienst u dus niets. U krijgt prijs en dekking op papier en u beslist." }
+form:
+  h2: "Vertel ons uw situatie, wij maken een offerte"
+  p: "U krijgt een vergelijking van de opties die bij u passen. Het gaat het snelst als u meteen dit vermeldt:"
+  datos:
+    - { b: "Als u verhuist", s: "Wanneer u aankomt, in welke gemeente, met hoeveel personen en of u een auto meebrengt." }
+    - { b: "Als u investeert of eigenaar bent", s: "Soort eigendom, ligging, gebruik (leeg, langdurige verhuur, vakantieverhuur) en geplande werken." }
+    - { b: "Vrijblijvend en kosteloos", s: "Wij geven u prijs en dekking, u beslist." }
+  eyebrow: "Een specialist helpt u verder"
+  titulo: "Welke vragen hebt u?"
+  texto: "Het formulier is in het Engels. U krijgt een offerte en een vergelijking op maat."
+  alt: "Ziet u het formulier niet?"
+  alt_b: "Open het in een nieuw venster"
+  nota: "Schrijft u liever rechtstreeks? Mail naar <a href=\"mailto:info@retuertoyasociados.com\">info@retuertoyasociados.com</a> of stuur een WhatsApp-bericht naar +34 667 420 381."
+panel:
+  h2: "Bent u al klant?"
+  p: "In uw persoonlijke zone e-Client bekijkt u op elk moment polissen en betalingen en meldt u schade."
+indice:
+  h1: "Blog: verzekeringen voor wonen en investeren op Tenerife"
+  p: "Wat u best weet als u naar het eiland verhuist, er koopt of er verhuurt: wat u verzekert, welke papieren nodig zijn en wat kan wachten."
+  mas: "Meer artikels bij Retuerto y Asociados (in het Engels)"
+  panel: "Hebt u een concrete vraag?"
+  panel_p: "Schrijf ons, wij antwoorden zonder vakjargon."

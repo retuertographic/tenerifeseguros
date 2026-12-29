@@ -1,0 +1,111 @@
+hero:
+  eyebrow: "Insurance in Tenerife · Living and investing"
+  h1: "Moving to Tenerife or investing here? Get your insurance right from the start"
+  lead: "Residency, car and family if you are relocating. Homes, buildings, tenants and business if you are investing. As brokers we compare several insurers and explain the differences in plain language. We represent you, not the insurance company."
+  b1: "I'm moving here"
+  b2: "I invest or own property"
+  respaldo: "Your best backing"
+  stats:
+    - { b: "34+", s: "years advising on insurance" }
+    - { b: "On the island", s: "office in Santa Cruz de Tenerife" }
+    - { b: "Several insurers", s: "compared for your case" }
+    - { b: "No cost", s: "for our advice" }
+entradas:
+  h2: "What brings you to Tenerife?"
+  p: "A family settling in and someone buying a flat to let need very different cover. Choose your situation and start with what matters."
+  items:
+    - foto: "res-mudarte"
+      alt: "A smiling man and woman carrying boxes into a house"
+      eyebrow: "I'm moving here"
+      h3: "Relocating to the island"
+      p: "You are changing home and system at the same time: other rules, other insurers and often another language."
+      lista: ["Health cover that is valid for residency", "Car, number plates and foreign driving licence", "Your home, whether you buy or rent", "Life, funeral cover with repatriation, and pets"]
+    - foto: "res-invertir"
+      alt: "Aerial view of Las Teresitas beach and San Andrés, Santa Cruz de Tenerife"
+      propiedad: true
+      eyebrow: "I invest or own property"
+      h3: "Buying, letting or managing property"
+      p: "Wherever you live, the aim is to protect what you own in the Canary Islands and the income it brings in."
+      lista: ["Flats, houses and entire buildings", "Unpaid rent and tenant damage", "Building works before letting or selling", "Liability as an owner and as a business"]
+bloques: ["vivir", "invertir"]
+vivir:
+  id: "living"
+  grid: "g4"
+  eyebrow: "I'm moving here"
+  h2: "What to insure when you move to Tenerife"
+  p: "You do not have to buy everything on day one. These are the points that cause most doubts, and most unpleasant surprises."
+  cards:
+    - { u: "moving-to-tenerife-what-insurance-you-need", foto: "res-mudarte", alt: "A smiling man and woman carrying boxes into a house", h3: "Where to start", p: "What to arrange before you travel, in the first weeks, and later on.", more: "See the order" }
+    - { u: "health-insurance-for-spanish-residency", foto: "res-salud-residencia", alt: "Doctor talking with a patient in her surgery", h3: "Health cover for residency", p: "What consulates and immigration offices usually ask for, and why a travel policy will not do.", more: "The requirements" }
+    - { u: "driving-in-spain-with-a-foreign-licence-and-insurance", foto: "res-carnet", alt: "Young man in a checked shirt driving a car", h3: "Your licence and your car", p: "UK, EU or elsewhere: how long your licence is valid and what it means for your cover.", more: "Check your case" }
+    - { u: "volcano-storms-and-the-consorcio-who-pays", foto: "res-volcan", alt: "Volcanic mountain above a wide pine forest", h3: "Volcano and storms", p: "Who pays for extraordinary damage, and the one condition you must meet.", more: "Who pays" }
+invertir:
+  id: "investing"
+  grid: "g3-blog"
+  eyebrow: "I invest or own property"
+  h2: "Insurance for investors and property owners"
+  p: "A property is an asset and also a source of liability. These guides follow an investment from purchase to rental."
+  cards:
+    - { u: "investing-in-tenerife-property-insurance", foto: "res-invertir", alt: "Aerial view of Las Teresitas beach and San Andrés, Santa Cruz de Tenerife", h3: "Investing in property", p: "The cover that protects the deal before, during and after signing.", more: "Follow the steps" }
+    - { u: "buying-a-building-or-several-flats-one-policy-or-several", foto: "res-edificio", alt: "Façade of a residential building with balconies", h3: "A building or several flats", p: "When a single policy makes sense and when each home needs its own.", more: "Compare options" }
+    - { u: "buy-to-let-in-tenerife-unpaid-rent-damage-and-liability", foto: "res-comprar-alquilar", alt: "Keys to a flat being handed over", h3: "Buy to let", p: "Unpaid rent, damage and liability: three different risks, three answers.", more: "Protect the rent" }
+    - { u: "renovating-before-renting-or-selling-who-covers-the-works", foto: "res-reforma", alt: "Builder in a yellow hard hat measuring a wall", h3: "Renovating before letting or selling", p: "What your policy covers during the works, and what the contractor's should.", more: "Before you start" }
+    - { u: "insuring-a-tenerife-home-as-a-non-resident", foto: "res-no-residente", alt: "Houses and palm trees by a marina with cliffs behind", h3: "Owning a home as a non-resident", p: "How to insure and look after a property from thousands of miles away.", more: "Manage it remotely" }
+    - { u: "starting-a-business-in-the-canaries-first-year-insurance", foto: "res-empresa", alt: "Woman in an apron hanging an open sign on her shop door", h3: "Starting a business", p: "Which cover is compulsory, which you will be asked for and which keeps you going.", more: "The first year" }
+  nota: "Looking for a specific product? See <a href=\"MATRIZ/seguro-impago-alquiler-particulares.html\">unpaid rent insurance</a>, <a href=\"MATRIZ/illegal-occupation-insurance.html\">illegal occupation insurance</a> and <a href=\"MATRIZ/seguro-titulo-propiedad-esp-particulares.html\">title insurance</a> on our main website."
+corredor:
+  eyebrow: "Good to know"
+  h2: "What a Spanish insurance broker actually does"
+  p: ["In Spain, an agent works for an insurer. A broker (corredor de seguros) works for the client: we look at the market, recommend cover and stand by the insured, not by one particular company.", "We are registered with the Spanish insurance regulator, the DGSFP, under number J-2690."]
+  b: "About us"
+  checks:
+    - { b: "We compare the market", s: "Our advice rests on an objective analysis of contracts from a sufficient number of insurers." }
+    - { b: "It costs you nothing", s: "The insurer pays the broker through commission. As a rule there is no charge to the client." }
+    - { b: "We handle the paperwork", s: "From taking out the policy to dealing with a claim, if one arises." }
+    - { b: "We defend your interests", s: "In front of the insurance company, when it matters." }
+blog:
+  h2: "Latest from our blog"
+  p: "Guides for people who settle, buy or let in Tenerife: residency, homes, building works, tenants and what makes the island different."
+  b: "See the whole blog"
+mitos:
+  eyebrow: "Common misconceptions"
+  h2: "What people assume and what really happens"
+  p: "Six ideas we often hear from newcomers and investors, and which can prove expensive."
+  items:
+    - { f: "“My policy from home covers me here.”", r: "Many policies cover trips and temporary stays, not a change of residence or a house abroad. Ask your insurer for an answer in writing." }
+    - { f: "“If the volcano destroys my house, the state pays.”", r: "The Consorcio de Compensación de Seguros pays, but only if you hold a policy in force on whatever was damaged. Without one you depend on public aid, if there is any." }
+    - { f: "“I insure the house for what I paid.”", r: "The price includes the land, which does not burn. What you insure is the cost of rebuilding, and that may be lower or higher than the purchase price." }
+    - { f: "“The community policy already covers my flat.”", r: "It mainly covers the building and shared areas. Your improvements, furniture, liability as an owner and rental income are usually left out." }
+    - { f: "“The deposit protects me from a bad tenant.”", r: "A deposit is limited and is returned at the end. A long arrears or serious damage can easily exceed it, which is why specific cover exists." }
+    - { f: "“The mortgage forces me to use the bank's insurance.”", r: "The bank may require buildings cover, but it must accept another insurer's policy with equivalent guarantees. You may lose a discount on the interest rate, so do the sums." }
+faq:
+  h2: "Frequently asked questions"
+  items:
+    - { q: "Can I take out insurance before I arrive?", a: "Often, yes. Health insurance is usually arranged beforehand, precisely because residency depends on it, and home insurance can start on the day you sign. Documents can be sent and signed remotely." }
+    - { q: "What if I do not have an NIE yet?", a: "It depends on the policy and the insurer. Some accept a passport and update the number later; others do not. Tell us which documents you already have." }
+    - { q: "Can I insure a home in Tenerife if I do not live in Spain?", a: "Yes. You do not need to be resident to insure a property located here. What matters is declaring that it is not your main home and how long it stands empty. More in <a href=\"blog/insuring-a-tenerife-home-as-a-non-resident/\">insuring a home as a non-resident</a>." }
+    - { q: "I own several flats. One policy or several?", a: "It depends on whether they form a whole building, how they are used and in whose name they are held. We compare both routes in <a href=\"blog/buying-a-building-or-several-flats-one-policy-or-several/\">buying a building or several flats</a>." }
+    - { q: "What language are the policies in?", a: "Contracts with Spanish insurers are normally in Spanish. Before signing, ask us to go through what is covered, what is excluded and what you must declare." }
+    - { q: "What does your advice cost?", a: "The insurer pays the broker through commission so, as a rule, our service costs you nothing. You receive the price and the cover in writing, and you decide." }
+form:
+  h2: "Tell us about your case and we will prepare a quote"
+  p: "You will receive a comparison of the options that suit you. To save time, include this in your first message:"
+  datos:
+    - { b: "If you are moving here", s: "When you arrive, which town, how many of you and whether you are bringing a car." }
+    - { b: "If you invest or own property", s: "The type of property, where it is, how it is used (empty, long let, holiday let) and any planned works." }
+    - { b: "No obligation, no cost", s: "We give you the price and the cover; you decide." }
+  eyebrow: "A specialist will help you"
+  titulo: "What would you like to ask?"
+  texto: "We will reply with a quote and a tailored comparison."
+  alt: "Can't see the form?"
+  alt_b: "Open it in a new window"
+  nota: "Rather talk? Call <a href=\"tel:+34922235203\">+34 922 235 203</a> or send a WhatsApp message to +34 667 420 381."
+panel:
+  h2: "Already a client?"
+  p: "In your private e-Client area you can check policies and receipts and report a claim at any time."
+indice:
+  h1: "Insurance blog: living and investing in Tenerife"
+  p: "What to know if you move, buy or let on the island: what to insure, which documents you need and what can wait."
+  mas: "More insurance articles at Retuerto y Asociados"
+  panel: "Do you have a specific question?"
+  panel_p: "Write to us and we will answer without jargon."

@@ -3,6 +3,7 @@ title: "Seguros al mudarte a Tenerife: cuáles necesitas | Retuerto y Asociados"
 description: "Salud, coche, vivienda, responsabilidad civil y vida: qué conviene resolver antes de llegar a la isla, qué en las primeras semanas y qué puede esperar."
 date: 2026-12-21 01:50:00
 permalink: /blog/que-seguros-necesitas-al-mudarte-a-tenerife/
+ref: "mud"
 imagen: "res-mudarte"
 imagen_alt: "Un hombre y una mujer sonrientes cargan cajas en una casa"
 posicion: "55% 40%"

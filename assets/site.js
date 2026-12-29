@@ -1,6 +1,14 @@
 // Textos de la interfaz según el idioma de la página (<html lang>).
-var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
-var T = EN ? {
+var IDIOMA = (document.documentElement.lang || 'es').slice(0, 2);
+var T = IDIOMA === 'de' ? {
+  abrir: 'Menü öffnen', cerrar: 'Menü schließen', verDic: 'Im Glossar ansehen',
+  nombre: 'Name', telefono: 'Telefon', correo: 'E-Mail', ramo: 'Gewünschte Versicherung',
+  asunto: 'Angebotsanfrage', una: '1 Gesellschaft gefunden', varias: ' Gesellschaften gefunden'
+} : IDIOMA === 'nl' ? {
+  abrir: 'Menu openen', cerrar: 'Menu sluiten', verDic: 'Bekijk in de woordenlijst',
+  nombre: 'Naam', telefono: 'Telefoon', correo: 'E-mail', ramo: 'Gewenste verzekering',
+  asunto: 'Offerteaanvraag', una: '1 verzekeraar gevonden', varias: ' verzekeraars gevonden'
+} : IDIOMA === 'en' ? {
   abrir: 'Open menu', cerrar: 'Close menu', verDic: 'See in the glossary',
   nombre: 'Name', telefono: 'Phone', correo: 'Email', ramo: 'Insurance of interest',
   asunto: 'Quote request', una: '1 company found', varias: ' companies found'
